@@ -190,3 +190,17 @@ test('paridade: prazoMs do site === prazoMs do monitor', () => {
   assert.ok(casos.length >= 20);
   for (const c of casos) assert.deepEqual(prazoMs(c), monitor.prazoMs(c), `divergiu em ${JSON.stringify(c)}`);
 });
+
+// Percentuais do incentivo a qualificacao do IFFar conferidos em 28/11/2026 na fonte oficial (Senado, Lei 15.141/2025,
+// Anexo CCXXIII = Anexo IV da Lei 11.091: especializacao >= 360 h 30%, mestrado 52%, doutorado 75%). Se o cartao mudar
+// esses numeros, o teste falha: conferir a lei de novo (ver ESTADO.md) antes de mexer. Sai do teste quando o IFFar sair do site.
+test('dados: incentivo a qualificacao do IFFar = 30/52/75% (Lei 15.141/2025, conferido 28/11/2026)', () => {
+  const dados = JSON.parse(fs.readFileSync(path.join(RAIZ, 'site', 'dados', 'concurso.json'), 'utf8'));
+  const iffar = dados.situacao.find((it) => /IFFar/.test(it.titulo));
+  if (!iffar) return; // certame saiu do site: nada a travar
+  const item = (iffar.detalhes || []).find((d) => d.rotulo === 'Incentivo à qualificação');
+  assert.ok(item, 'cartao IFFar sem o item "Incentivo à qualificação"');
+  assert.match(item.valor, /especialização \(360 h ou mais\) 30%/);
+  assert.match(item.valor, /mestrado 52%/);
+  assert.match(item.valor, /doutorado 75%/);
+});
