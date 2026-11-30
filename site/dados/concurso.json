@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "27/11/2026",
+  "atualizadoEm": "30/11/2026",
   "avisoTopo": "Somente certames com inscrições abertas. Certames encerrados foram removidos. Prazos podem mudar; confirme o edital e o portal oficial antes de se inscrever.",
   "situacao": [
     {
@@ -35,9 +35,9 @@
         { "rotulo": "Auxílio-alimentação", "valor": "R$ 1.192,00 (jornada de 40 horas)" },
         { "rotulo": "Auxílio pré-escolar", "valor": "R$ 526,64" },
         { "rotulo": "Outros benefícios", "valor": "Auxílio-transporte e assistência à saúde suplementar, na forma da lei (sem valor no edital)" },
-        { "rotulo": "Incentivo à qualificação", "valor": "Pago sobre o vencimento a quem tiver escolaridade superior à exigida pelo cargo (item 1.7.7.1 do edital). Como o Odontólogo já exige graduação, contam: especialização (360 h ou mais) 30%, mestrado 52% e doutorado 75%." }
+        { "rotulo": "Incentivo à qualificação", "valor": "Pago sobre o padrão de vencimento a quem tiver escolaridade superior à exigida pelo cargo (art. 12-A da Lei nº 11.091/2005): especialização (360 h ou mais) 30%, mestrado 52% e doutorado 75% (Anexo IV, na redação dada pela Lei nº 15.141/2025). Não acumulável." }
       ],
-      "fonteDados": "Edital nº 406/2026 do IFFar (PDF oficial, Rev 10 de 12/11/2026), conferido em 26/11/2026, e Edital nº 434/2026 (resultado do sorteio complementar das vagas reservadas e retificação do Anexo I, DOU de 25/11/2026), conferido em 27/11/2026. PENDENTE: o site da Fundatec não respondeu à consulta automática, então outras publicações da banca não foram conferidas.",
+      "fonteDados": "Edital nº 406/2026 do IFFar (PDF oficial, Rev 10 de 12/11/2026), conferido em 26/11/2026; Edital nº 434/2026 (resultado do sorteio complementar das vagas reservadas e retificação do Anexo I, DOU de 25/11/2026), conferido em 27/11/2026; e Editais nº 437/2026 e 440/2026, conferidos em 30/11/2026 nos PDFs publicados pelo IFFar. O vencimento básico do nível E permanece R$ 5.215,39; as alterações de requisito desses dois editais são do cargo Técnico de Laboratório/Área Biologia. Os percentuais do incentivo foram confirmados em 28/11/2026 na Lei nº 15.141/2025, art. 132 e Anexo CCXXIII (Anexo IV da Lei nº 11.091/2005), conforme publicação oficial do Senado. A Fundatec segue bloqueando consulta automática com desafio AWS WAF; a página oficial de concursos do IFFar foi usada para localizar as publicações e mostrava o Edital nº 440/2026 como a publicação mais recente do certame.",
       "monitorar": ["https://www.iffarroupilha.edu.br/editais-concursos"],
       "links": [
         {
@@ -51,6 +51,18 @@
         {
           "texto": "Resultado do sorteio das vagas (Edital 434/2026)",
           "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49039-edital-n%C2%BA-434-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-resultado-do-sorteio-p%C3%BAblico-complementar"
+        },
+        {
+          "texto": "Retificação do edital (Edital 437/2026)",
+          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49040-edital-n%C2%BA-437-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-retifica%C3%A7%C3%A3o-do-edital-de-abertura"
+        },
+        {
+          "texto": "2ª retificação do edital (Edital 440/2026)",
+          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49070-edital-n%C2%BA-440-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-2%C2%AA-retifica%C3%A7%C3%A3o-do-edital-de-abertura"
+        },
+        {
+          "texto": "Lei nº 15.141/2025 (Anexo CCXXIII, fonte oficial do Senado)",
+          "url": "https://legis.senado.gov.br/norma/40946961"
         }
       ]
     },
