@@ -924,6 +924,7 @@ comandos:
   listar [--estado <e>] [--categoria <c>] [--json]
   mostrar <id>
   consolidar [--copiar-memoria]
+  onde                            mostra o armazenamento de aprendizados selecionado
   validar | revisar | inicio | gatilho
 ambiente: APRENDIZADOS_DIR, APRENDIZADOS_REPO, APRENDIZADOS_HOME, APRENDIZADOS_AGORA`;
 
@@ -1040,6 +1041,20 @@ const CMDS = {
 
   pendentes(ctx) {
     return { out: formatarPendentes(estadoOuErro(ctx)), code: 0 };
+  },
+
+  onde(ctx) {
+    const armazenamento = ctx.armazenamento;
+    if (armazenamento.modo === 'global') {
+      return { out: `Script global selecionado: ${armazenamento.caminho}`, code: 0 };
+    }
+    if (armazenamento.modo === 'configurado') {
+      return { out: `Armazenamento configurado por APRENDIZADOS_DIR: ${armazenamento.caminho}`, code: 0 };
+    }
+    return {
+      out: `Armazenamento local legado: ${armazenamento.caminho}\nScript global ausente: ${armazenamento.scriptGlobal}`,
+      code: 0,
+    };
   },
 
   'marcar-mostrado'(ctx, args) {
@@ -1370,11 +1385,12 @@ function resolverContexto(env) {
   const aqui = path.dirname(fileURLToPath(import.meta.url));
   const home = env.APRENDIZADOS_HOME || os.homedir();
   const dir = env.APRENDIZADOS_DIR
-    || path.join(os.homedir(), '.claude', 'projects', 'c--Users-rafael-ioppi-apostilas-dentista-furb', 'memory');
+    || path.join(home, '.claude', 'projects', 'c--Users-rafael-ioppi-apostilas-dentista-furb', 'memory');
+  const armazenamento = resolverArmazenamento(env, home);
   let agora;
   try { agora = iso(env.APRENDIZADOS_AGORA || undefined); } catch (e) { throw new ErroApp(2, `APRENDIZADOS_AGORA inválida: ${env.APRENDIZADOS_AGORA}`); }
   const esperaMs = env.APRENDIZADOS_LOCK_ESPERA_MS ? Number(env.APRENDIZADOS_LOCK_ESPERA_MS) : 5000;
-  return { dir, repo: env.APRENDIZADOS_REPO || path.resolve(aqui, '..'), home, agora, esperaMs };
+  return { dir, repo: env.APRENDIZADOS_REPO || path.resolve(aqui, '..'), home, agora, esperaMs, armazenamento };
 }
 
 /** Ponto de entrada da CLI. Devolve o codigo de saida (nao chama process.exit). */
@@ -1408,19 +1424,30 @@ export function main(argv = process.argv.slice(2), env = process.env) {
 /**
  * Script global (24/11/2026, ordem do dono: "tem que funcionar sempre, em todos os projetos"):
  * ~/.claude/memoria-global/aprendizados/aprendizados.mjs guarda o registro no Google Drive e vale em qualquer PC.
- * Delega para ele quando APRENDIZADOS_DIR nao foi definida, a pasta antiga (fixa no PC de origem) nao existe
- * e o script global existe. No PC de origem, sem script global, nada muda.
+ * Delega para ele quando APRENDIZADOS_DIR nao foi definida e o script global existe.
+ * A pasta antiga so e usada como fallback quando o script global nao esta disponivel.
  */
-export function scriptGlobalParaDelegar(env = process.env, home = os.homedir()) {
+export function scriptGlobalParaDelegar(env = process.env, home = env.APRENDIZADOS_HOME || os.homedir()) {
   if (env.APRENDIZADOS_DIR) return null;
-  const antigo = path.join(home, '.claude', 'projects', 'c--Users-rafael-ioppi-apostilas-dentista-furb', 'memory');
-  if (fs.existsSync(antigo)) return null;
   const global = path.join(home, '.claude', 'memoria-global', 'aprendizados', 'aprendizados.mjs');
   return fs.existsSync(global) ? global : null;
 }
 
+function resolverArmazenamento(env, home) {
+  const global = scriptGlobalParaDelegar(env, home);
+  if (global) return { modo: 'global', caminho: global };
+  if (env.APRENDIZADOS_DIR) {
+    return { modo: 'configurado', caminho: path.resolve(env.APRENDIZADOS_DIR) };
+  }
+  return {
+    modo: 'local',
+    caminho: path.join(home, '.claude', 'projects', 'c--Users-rafael-ioppi-apostilas-dentista-furb', 'memory'),
+    scriptGlobal: path.join(home, '.claude', 'memoria-global', 'aprendizados', 'aprendizados.mjs'),
+  };
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const global = scriptGlobalParaDelegar();
+  const global = scriptGlobalParaDelegar(process.env, process.env.APRENDIZADOS_HOME || os.homedir());
   if (global) {
     const r = spawnSync(process.execPath, [global, ...process.argv.slice(2)], { stdio: 'inherit' });
     if (r.error || r.signal) process.stderr.write(`erro: o script global ${global} não rodou (${r.error?.message ?? `sinal ${r.signal}`})\n`);

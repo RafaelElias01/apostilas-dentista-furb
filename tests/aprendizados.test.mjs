@@ -1232,7 +1232,44 @@ test('42. acharSegredo: IPv4 de verdade é acusado; versões e números parecido
   }
 });
 
-test('global. delega ao script global só sem APRENDIZADOS_DIR, sem a pasta antiga e com o global presente', () => {
+test('onde mostra o armazenamento local e prioriza o script global quando disponível', (t) => {
+  const c = ctx(t);
+  let r = run(c, ['onde']);
+  assert.equal(r.status, 0, r.todo);
+  assert.ok(r.stdout.includes(path.resolve(c.dir)), r.stdout);
+
+  const env = { APRENDIZADOS_DIR: '' };
+  const antigo = path.join(c.home, '.claude', 'projects', 'c--Users-rafael-ioppi-apostilas-dentista-furb', 'memory');
+  r = run(c, ['onde'], { env });
+  assert.equal(r.status, 0, r.todo);
+  assert.ok(r.stdout.includes(antigo), r.stdout);
+  assert.match(r.stdout, /Script global ausente/);
+
+  const global = path.join(c.home, '.claude', 'memoria-global', 'aprendizados', 'aprendizados.mjs');
+  fs.mkdirSync(path.dirname(global), { recursive: true });
+  fs.writeFileSync(
+    global,
+    "const cmd = process.argv[2]; process.stdout.write(cmd === 'onde' ? 'Armazenamento global: ' + process.argv[1] : 'global:' + cmd);",
+    'utf8',
+  );
+  fs.mkdirSync(antigo, { recursive: true });
+
+  r = run(c, ['onde']);
+  assert.equal(r.status, 0, r.todo);
+  assert.ok(r.stdout.includes(path.resolve(c.dir)), r.stdout);
+  assert.match(r.stdout, /APRENDIZADOS_DIR/);
+
+  r = run(c, ['onde'], { env });
+  assert.equal(r.status, 0, r.todo);
+  assert.ok(r.stdout.includes(global), r.stdout);
+  assert.match(r.stdout, /Armazenamento global/);
+
+  r = run(c, ['pendentes'], { env });
+  assert.equal(r.status, 0, r.todo);
+  assert.equal(r.stdout, 'global:pendentes');
+});
+
+test('global. delega ao script global quando APRENDIZADOS_DIR não foi definida', () => {
   const home = fs.mkdtempSync(path.join(os.tmpdir(), 'apr-home-'));
   try {
     const global = path.join(home, '.claude', 'memoria-global', 'aprendizados', 'aprendizados.mjs');
@@ -1243,7 +1280,7 @@ test('global. delega ao script global só sem APRENDIZADOS_DIR, sem a pasta anti
     assert.equal(M.scriptGlobalParaDelegar({}, home), global, 'com global e sem pasta antiga: delega');
     assert.equal(M.scriptGlobalParaDelegar({ APRENDIZADOS_DIR: home }, home), null, 'APRENDIZADOS_DIR definida: não delega');
     fs.mkdirSync(antigo, { recursive: true });
-    assert.equal(M.scriptGlobalParaDelegar({}, home), null, 'PC de origem (pasta antiga existe): não delega');
+    assert.equal(M.scriptGlobalParaDelegar({}, home), global, 'global tem prioridade sobre a pasta antiga');
   } finally {
     fs.rmSync(home, { recursive: true, force: true });
   }
