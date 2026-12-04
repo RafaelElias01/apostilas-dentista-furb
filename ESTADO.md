@@ -1,5 +1,11 @@
 # ESTADO: Apostilas Cirurgião-Dentista FURB (atualizado em 2026-11-24)
 
+## Aba Concurso (04/12/2026)
+- Regra do dono: a página de concursos se atualiza e publica **sem pedir aval**; só apostilas precisam de aval (e só quando ele pedir). Concursos novos são a prioridade.
+- No site: Lebon Régis (até 05/12), Sede Nova (18/12), IFFar (21/12), Passos Maia (21/12), Chapecó (07/12 a 07/01). Saiu São José do Inhacorá (encerrado 30/11).
+- Chapecó conferido no edital oficial. Lebon Régis, Sede Nova e Passos Maia: **só agregador**, marcados PENDENTE; falta achar o edital oficial.
+- Piratini: reabertura de 14 a 29/12 é só para Mecânico. Não verificados: Rio Grande (RS), Indaial (SC), Brigada Militar (RS).
+
 ## Memória do Claude entre PCs (2026-11-27)
 - A memória de `~/.claude` agora viaja pelo repo **privado** `RafaelElias01/claude-memoria` (clone em `~/claude-memoria`; ver o LEIAME de lá). Neste PC (o do proxy) os hooks SessionStart/Stop já estão instalados.
 - **No outro PC, uma vez:** `git clone https://github.com/RafaelElias01/claude-memoria.git "$HOME/claude-memoria"`, depois `node "$HOME/claude-memoria/sync.mjs" sincronizar`, depois instalar os mesmos dois hooks no `~/.claude/settings.json` de lá (sem copiar o settings.json daqui: ele tem o proxy).

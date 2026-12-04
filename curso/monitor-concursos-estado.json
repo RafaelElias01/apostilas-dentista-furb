@@ -1,6 +1,60 @@
 {
-  "geradoEm": "2026-11-27T18:59:29.089Z",
+  "geradoEm": "2026-12-04T19:49:16.839Z",
   "itens": {
+    "Lebon Régis (SC): processo seletivo temporário": {
+      "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil": {
+        "datas": [
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-27",
+          "2026-12-05",
+          "2026-12-07",
+          "2026-12-11",
+          "2026-12-13"
+        ],
+        "links": [
+          "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
+          "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+          "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
+          "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil"
+        ],
+        "sha": "25e230f874397ad6e691c92411a0c71c497962da66264ff30d80ac76c211ebc8",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:12.431Z"
+      }
+    },
+    "Sede Nova (RS): inscrições abertas": {
+      "https://odonconcursos.com.br/noticias.aspx?id=ZHNGUURwbUdFZTQ9": {
+        "datas": [
+          "2026-11-19",
+          "2026-12-18",
+          "2026-12-21",
+          "2027-01-24"
+        ],
+        "links": [],
+        "sha": "b2cb9ebfdedc5fa068b6239d29c13a1e4a4075dcc52923c24a0e3f69270749f1",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:12.442Z"
+      },
+      "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-abre-concurso-publico-e-processo-seletivo-com-diversas-vagas": {
+        "datas": [
+          "2026-11-19",
+          "2026-12-18",
+          "2026-12-21",
+          "2027-01-24",
+          "2027-04-04"
+        ],
+        "links": [
+          "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
+          "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+          "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
+          "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil"
+        ],
+        "sha": "a85528395ca4b00ae71d150d244b56b11496c38d13dd0f36486ad4a783ea3d11",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:12.443Z"
+      }
+    },
     "IFFar (RS): inscrições abertas": {
       "https://www.iffarroupilha.edu.br/editais-reitoria/item/48859-edital-n%C2%BA-406-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar": {
         "datas": [
@@ -13,9 +67,9 @@
         "links": [
           "https://www.iffarroupilha.edu.br/component/k2/attachments/download/60771/6db1a9c7c5589cf415840c0d8e9c79d5"
         ],
-        "sha": "97334295f7b2b1666b58238ef0b041694517a5eead9ab625fabe9a3d324688cb",
+        "sha": "9c1537544d892a9e4d42243bcb1127a257591fe546437ffd5792f0e8736f4b47",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:26.626Z"
+        "verificadoEm": "2026-12-04T19:49:12.443Z"
       },
       "https://www.iffarroupilha.edu.br/component/k2/attachments/download/60771/6db1a9c7c5589cf415840c0d8e9c79d5": {
         "datas": [
@@ -76,7 +130,7 @@
         "links": [],
         "sha": "180d08c898088f149013203b5c0566e95430c7f61388b8ec84f51f2fe1e40f62",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:26.638Z"
+        "verificadoEm": "2026-12-04T19:49:12.838Z"
       },
       "https://www.iffarroupilha.edu.br/editais-reitoria/item/49039-edital-n%C2%BA-434-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-resultado-do-sorteio-p%C3%BAblico-complementar": {
         "datas": [
@@ -87,9 +141,101 @@
         "links": [
           "https://www.iffarroupilha.edu.br/component/k2/attachments/download/61091/130cd667c4c93e107648b74893b6627a"
         ],
-        "sha": "646b0469a01ec70b29eb9378018913eb13fe7b84361f4658ab746b7100b7cf17",
+        "sha": "470b6a719338e81e9a4d3611d3d07115975384315843e80970c5bc2b123bce7d",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:26.639Z"
+        "verificadoEm": "2026-12-04T19:49:12.928Z"
+      },
+      "https://www.iffarroupilha.edu.br/editais-reitoria/item/49040-edital-n%C2%BA-437-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-retifica%C3%A7%C3%A3o-do-edital-de-abertura": {
+        "datas": [
+          "2021-01-29",
+          "2021-02-01",
+          "2026-11-25"
+        ],
+        "links": [
+          "https://www.iffarroupilha.edu.br/component/k2/attachments/download/61092/ea75c35f35336405e7def70cc1f10f84"
+        ],
+        "sha": "f1ee35ebe13acad34f77cad4a7c34a93c87e5ab4d853b012098a9ff8434a1f75",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:13.284Z"
+      },
+      "https://www.iffarroupilha.edu.br/editais-reitoria/item/49070-edital-n%C2%BA-440-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-2%C2%AA-retifica%C3%A7%C3%A3o-do-edital-de-abertura": {
+        "datas": [
+          "2021-01-29",
+          "2021-02-01",
+          "2026-11-26"
+        ],
+        "links": [
+          "https://www.iffarroupilha.edu.br/component/k2/attachments/download/61115/209a02edc81a79becc6da1b2ddbe4d7c"
+        ],
+        "sha": "4c54f065177c3060fa5c626fa1fcb947747bf99ca6a8173d2b8fe1f215240917",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:13.633Z"
+      },
+      "https://legis.senado.gov.br/norma/40946961": {
+        "datas": [
+          "1993-07-28",
+          "1998-05-27",
+          "1998-06-03",
+          "2001-05-15",
+          "2001-10-31",
+          "2001-12-26",
+          "2002-01-09",
+          "2002-01-11",
+          "2002-07-02",
+          "2002-07-03",
+          "2002-11-13",
+          "2003-05-28",
+          "2003-11-19",
+          "2004-04-01",
+          "2004-05-20",
+          "2004-06-02",
+          "2004-06-09",
+          "2004-06-16",
+          "2004-07-15",
+          "2004-11-25",
+          "2004-12-27",
+          "2005-01-07",
+          "2005-01-12",
+          "2005-01-13",
+          "2005-07-29",
+          "2005-09-02",
+          "2005-12-22",
+          "2006-07-06",
+          "2006-09-08",
+          "2006-10-05",
+          "2006-10-19",
+          "2006-12-29",
+          "2007-06-20",
+          "2007-10-04",
+          "2007-11-08",
+          "2008-09-17",
+          "2008-09-22",
+          "2008-12-24",
+          "2009-02-02",
+          "2009-05-27",
+          "2009-12-23",
+          "2010-06-30",
+          "2011-11-18",
+          "2012-04-30",
+          "2012-08-07",
+          "2012-12-28",
+          "2014-09-03",
+          "2016-07-29",
+          "2018-06-18",
+          "2021-09-16",
+          "2023-09-14",
+          "2024-05-31",
+          "2024-12-31",
+          "2025-06-02",
+          "2025-06-03",
+          "2026-03-30",
+          "2026-03-31",
+          "2026-07-13"
+        ],
+        "links": [],
+        "sha": "eadb3ffc38b89f5c684d44dd02620d7bec607f5fab1e2809a77fb435591db151",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:13.793Z"
       },
       "https://www.iffarroupilha.edu.br/editais-concursos": {
         "datas": [
@@ -121,65 +267,78 @@
         ],
         "sha": "eaa6d0d72b1237c0a4ebfa375324fe90c6faf3241d1c19bb68bafa0a2cf354b2",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:26.640Z"
+        "verificadoEm": "2026-12-04T19:49:13.826Z"
       }
     },
-    "São José do Inhacorá (RS): inscrições abertas": {
-      "https://www.premierconcursos.com.br/concursos_andamento_sji2026cp.html": {
+    "Passos Maia (SC): processo seletivo temporário": {
+      "https://www.pciconcursos.com.br/noticias/prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520": {
         "datas": [
-          "--11-30",
-          "2026-10-28",
-          "2026-11-19"
+          "2026-12-01",
+          "2026-12-10",
+          "2026-12-21",
+          "2026-12-22",
+          "2027-01-06",
+          "2027-01-09"
         ],
         "links": [
-          "https://www.premierconcursos.com.br/2026/files/saojosedoinhacora/SJI-ED1962026-CP-LvEqGwZo.pdf",
-          "https://www.premierconcursos.com.br/2026/files/saojosedoinhacora/SJI-ED1982026-CP-PgKeImMe-Retifica.pdf"
+          "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
+          "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+          "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
+          "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil"
         ],
-        "sha": "1b689e23f2d84c33fa2d4ab528bc675dcf4366370625b2cf501aa8e551ecab89",
+        "sha": "ba808d430ae78317ee0ee1f2efb229918241d780d2390736503a2fc4cac1819a",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:26.966Z"
-      },
-      "https://www.premierconcursos.com.br/2026/files/saojosedoinhacora/SJI-ED1962026-CP-LvEqGwZo.pdf": {
+        "verificadoEm": "2026-12-04T19:49:13.975Z"
+      }
+    },
+    "Chapecó (SC): inscrições de 07/12 a 07/01": {
+      "https://concursos.objetivas.com.br/informacoes/2650/": {
         "datas": [
-          "--10-30",
-          "1999-12-20",
-          "2016-09-09",
-          "2017-10-10",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-27",
-          "2026-11-30",
-          "2026-12-04",
-          "2026-12-20",
-          "2026-12-21"
-        ],
-        "links": [],
-        "sha": "f6cfda0cd91904d2df57518fa2231205b8ca344bea1a1e19a8da2b55fa329f4f",
-        "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:27.036Z"
-      },
-      "https://www.premierconcursos.com.br/2026/files/saojosedoinhacora/SJI-ED1982026-CP-PgKeImMe-Retifica.pdf": {
-        "datas": [
-          "2010-10-13",
-          "2011-12-13",
-          "2016-09-09",
-          "2025-09-09",
-          "2026-02-27",
-          "2026-11-19",
-          "2026-11-30",
-          "2026-12-04",
+          "2026-11-25",
           "2026-12-07",
-          "2026-12-10",
-          "2026-12-20",
-          "2026-12-21"
+          "2026-12-09",
+          "2027-01-07"
+        ],
+        "links": [
+          "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf"
+        ],
+        "sha": "7dda4be17551cb31e7c5586c496296aeabab3acf573f0cd28d458279303ea681",
+        "status": "ok",
+        "verificadoEm": "2026-12-04T19:49:14.527Z"
+      },
+      "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf": {
+        "datas": [
+          "--11-25",
+          "1975-06-30",
+          "1997-01-27",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-12-01",
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-18",
+          "2026-12-23",
+          "2027-01-05",
+          "2027-01-07",
+          "2027-01-19",
+          "2027-01-22",
+          "2027-02-05",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-18",
+          "2027-03-02",
+          "2027-03-05",
+          "2027-03-10",
+          "2027-03-28",
+          "2027-04-06",
+          "2027-04-09",
+          "2027-04-14",
+          "2027-04-16"
         ],
         "links": [],
-        "sha": "ae634e8ac62f95e0045ce2ca803b42a4c6726676cacbaa3a06b7dd13141615b7",
+        "sha": "c4830cd858104582696a8cf3002a19428feef4b6a2249f288e0e1eb67bb66e05",
         "status": "ok",
-        "verificadoEm": "2026-11-27T18:59:27.039Z"
+        "verificadoEm": "2026-12-04T19:49:14.530Z"
       }
     }
   }
