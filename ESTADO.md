@@ -1,6 +1,7 @@
 # ESTADO: Apostilas Cirurgião-Dentista FURB (atualizado em 2026-11-24)
 
 ## Aba Concurso (04/12/2026)
+- Tarefa na nuvem `trig_017FEqa7j6h6cCrF37di8UZm` (segundas e quintas, 7h): procura concursos, atualiza a aba e faz push na main. Em qualquer PC, dar `git pull` antes de mexer. Gerenciar em https://claude.ai/code/routines/trig_017FEqa7j6h6cCrF37di8UZm
 - Regra do dono: a página de concursos se atualiza e publica **sem pedir aval**; só apostilas precisam de aval (e só quando ele pedir). Concursos novos são a prioridade.
 - No site: Lebon Régis (até 05/12), Sede Nova (18/12), IFFar (21/12), Passos Maia (21/12), Chapecó (07/12 a 07/01). Saiu São José do Inhacorá (encerrado 30/11).
 - Chapecó conferido no edital oficial. Lebon Régis, Sede Nova e Passos Maia: **só agregador**, marcados PENDENTE; falta achar o edital oficial.
