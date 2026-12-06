@@ -3,8 +3,8 @@
 ## Aba Concurso (04/12/2026)
 - Tarefa na nuvem `trig_017FEqa7j6h6cCrF37di8UZm` (segundas e quintas, 7h): procura concursos, atualiza a aba e faz push na main. Em qualquer PC, dar `git pull` antes de mexer. Gerenciar em https://claude.ai/code/routines/trig_017FEqa7j6h6cCrF37di8UZm
 - Regra do dono: a página de concursos se atualiza e publica **sem pedir aval**; só apostilas precisam de aval (e só quando ele pedir). Concursos novos são a prioridade.
-- No site: Lebon Régis (até 05/12), Sede Nova (18/12), IFFar (21/12), Passos Maia (21/12), Chapecó (07/12 a 07/01). Saiu São José do Inhacorá (encerrado 30/11).
-- Chapecó conferido no edital oficial. Lebon Régis, Sede Nova e Passos Maia: **só agregador**, marcados PENDENTE; falta achar o edital oficial.
+- No site (06/12): Sede Nova (18/12), IFFar (21/12), Passos Maia (21/12), Chapecó (07/12 a 07/01). Saíram São José do Inhacorá (encerrado 30/11) e Lebon Régis (encerrado 05/12).
+- Conferidos no edital (06/12): Chapecó (PDF do Instituto Objetiva); **Passos Maia** (PDF oficial baixado do portal da SC Treinamentos, `portal.sctreinamentos.selecao.site/edital/ver/816`, idêntico à cópia do agregador; Dentista: cadastro de reserva, 20 ou 40 h, R$ 6.804,86 por 40 h, taxa R$ 130, só prova objetiva de 25 questões, mínimo 3,00 de 10, prova 09/01/2027, validade 2 anos); **Sede Nova** (texto integral do Edital de Abertura Rev 05 de 19/11/2026, lido em cópia em PDF do agregador Agrobase; Dentista: 1 vaga + CR, 44 h, R$ 8.180,40, taxa R$ 140, 40 questões, mínimo 50 de 100, prova 24/01/2027, inscrições até 17h de 18/12). PENDENTE só para Sede Nova: o site da Fundatec bloqueia consulta automática (resposta 202) e o da prefeitura não abriu, então falta conferir o arquivo original e se houve retificação.
 - Piratini: reabertura de 14 a 29/12 é só para Mecânico. Não verificados: Rio Grande (RS), Indaial (SC), Brigada Militar (RS).
 
 ## Memória do Claude entre PCs (2026-11-27)
