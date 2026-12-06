@@ -35,6 +35,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import crypto from 'node:crypto';
+import os from 'node:os';
 
 export const RAIZ = path.resolve(import.meta.dirname, '..');
 export const NOME_CURSO = 'Apostilas Dentista FURB';
@@ -98,6 +99,18 @@ export function conferirRodape(pdf, rotulo) {
   if (faltam.length) return { verificado: true, ok: false, motivo: `rodape "${prefixo} … Página X de ${N}" ausente em ${faltam.length} de ${N} pagina(s) (ex.: ${faltam.slice(0, 5).join(', ')})` };
   return { verificado: true, ok: true, motivo: '' };
 }
+// Espera (bloqueando) o arquivo existir e parar de crescer; devolve true se apareceu.
+export function esperarArquivoEstavel(arq, limiteMs) {
+  const fim = Date.now() + limiteMs; let ultimo = -1, estavel = 0;
+  const pausa = new Int32Array(new SharedArrayBuffer(4));
+  while (Date.now() < fim) {
+    let t = -1; try { t = fs.statSync(arq).size; } catch { /* ainda nao existe */ }
+    if (t > 0 && t === ultimo) { if (++estavel >= 5) return true; } else estavel = 0;
+    ultimo = t;
+    Atomics.wait(pausa, 0, 0, 200);
+  }
+  return false;
+}
 // PDF plausivel: tamanho minimo e cabecalho %PDF (existsSync sozinho aceitaria um arquivo vazio ou lixo).
 export function pdfValido(pdf) {
   try {
@@ -126,7 +139,13 @@ export function htmlParaPdf(arqHtml, pdf, { semRodape = false, semConferir = fal
   const tmp = pdf.replace(/\.pdf$/i, '') + '.tmp.pdf';
   fs.rmSync(tmp, { force: true });
   const falha = (msg) => { console.error(msg + ' O PDF anterior (se havia) foi preservado.'); fs.rmSync(tmp, { force: true }); return null; };
-  const r = spawnSync(nav, ['--headless', '--disable-gpu', '--no-pdf-header-footer', `--print-to-pdf=${tmp}`, pathToFileURL(path.resolve(arqHtml)).href], { stdio: 'inherit' });
+  // Perfil proprio e descartavel: sem ele o Chrome reaproveita o perfil padrao e, se o navegador do usuario
+  // estiver aberto, entrega a URL a ele e sai sem gerar PDF (erro de 06/12/2026).
+  const perfil = fs.mkdtempSync(path.join(os.tmpdir(), 'apostila-chrome-'));
+  const r = spawnSync(nav, ['--headless=new', '--disable-gpu', `--user-data-dir=${perfil}`, '--no-pdf-header-footer', `--print-to-pdf=${tmp}`, pathToFileURL(path.resolve(arqHtml)).href], { stdio: 'inherit' });
+  // Em alguns Chromes o processo lancado devolve o controle antes de terminar de gravar o PDF: espera o arquivo ficar pronto (tamanho estavel, ate 120 s).
+  if (!r.error && r.status === 0) esperarArquivoEstavel(tmp, 120000);
+  try { fs.rmSync(perfil, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch { /* perfil temporario preso por um processo do Chrome: o SO limpa depois */ }
   if (r.status !== 0 || !pdfValido(tmp)) return falha('ERRO: falha ao gerar PDF (arquivo ausente, pequeno demais ou sem cabecalho %PDF).');
   let conferido = false;
   if (conferir) {
