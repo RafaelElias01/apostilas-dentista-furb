@@ -30,3 +30,8 @@ test('repassa argumentos, stdin e codigo de saida ao global', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('contrato com o global real (se existir neste PC): `onde` termina com codigo 0', { skip: !fs.existsSync(path.join(os.homedir(), '.claude', 'memoria-global', 'aprendizados', 'aprendizados.mjs')) && 'programa global ausente' }, () => {
+  const r = roda({ APRENDIZADOS_GLOBAL_SCRIPT: '' }, ['onde']);
+  assert.equal(r.status, 0, r.stderr);
+});

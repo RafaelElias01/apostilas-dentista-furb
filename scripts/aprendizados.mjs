@@ -12,7 +12,8 @@ const global = process.env.APRENDIZADOS_GLOBAL_SCRIPT
 
 if (!fs.existsSync(global)) {
   process.stderr.write(`erro: programa global de aprendizados não encontrado em ${global}\n`
-    + 'Instale o programa global de aprendizados: veja LEIAME em ~/.claude/memoria-global/aprendizados\n');
+    + 'Instale o programa global de aprendizados: veja LEIAME em ~/.claude/memoria-global/aprendizados\n'
+    + '(copie a pasta "aprendizados" de outro PC ou do Google Drive; sem ela nao ha add/verificar/consolidar)\n');
   process.exit(1);
 }
 const r = spawnSync(process.execPath, [global, ...process.argv.slice(2)], { stdio: 'inherit' });

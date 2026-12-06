@@ -6,7 +6,7 @@ Antes de agir: `git pull`, depois leia `ESTADO.md` (seção "Estado geral em 202
 
 ## Onde parou
 - Foco: concurso Navegantes SC (Proc. Seletivo 0172/2026, prova 13/12/2026; inscrições até 25/11 23h59).
-- As 10 apostilas estão aplicadas, revisadas (code-review de conteúdo de 24/11/2026), regeradas e publicadas em `site/apostilas/`. Testes: `tests/gerador.test.mjs` 13/13, `tests/leis.test.mjs` 21/21, `tests/aprendizados.test.mjs` 45/45; leis 117/117 trechos conferidos.
+- As 10 apostilas estão aplicadas, revisadas (code-review de conteúdo de 24/11/2026), regeradas e publicadas em `site/apostilas/`. Testes: `tests/gerador.test.mjs` 13/13, `tests/leis.test.mjs` 21/21, `tests/aprendizados.test.mjs` (3 testes do wrapper; a logica e testada no programa global); leis 117/117 trechos conferidos.
 - `.claude/` é config local: não commitar.
 
 ## Se `fontes/` der "fonte inexistente" neste PC
