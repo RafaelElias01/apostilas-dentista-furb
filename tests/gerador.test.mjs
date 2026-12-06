@@ -211,3 +211,15 @@ test('(3) gera o PDF e confere "Apostila 01" e "Página X de N" em todas as pagi
   assert.strictEqual(a.status, 0, a.stderr);
   assert.ok(css.pdfValido(path.join(out, 'amostra-apostila-01-lingua-portuguesa.pdf')));
 });
+
+test('(3b) PDF sai com o Chrome do usuario aberto: gerador usa perfil proprio e espera o arquivo (erro de 06/12/2026)', () => {
+  const src = fs.readFileSync(path.join(RAIZ, 'scripts', 'apostila-css.mjs'), 'utf8');
+  assert.match(src, /--user-data-dir=/, 'o gerador precisa de --user-data-dir proprio');
+  assert.match(src, /esperarArquivoEstavel\(tmp/, 'o gerador precisa esperar o PDF ser gravado');
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'espera-'));
+  const f = path.join(d, 'a.bin');
+  assert.strictEqual(css.esperarArquivoEstavel(f, 600), false, 'arquivo que nunca aparece devolve false');
+  fs.writeFileSync(f, 'x'.repeat(10));
+  assert.strictEqual(css.esperarArquivoEstavel(f, 5000), true, 'arquivo estavel devolve true');
+  fs.rmSync(d, { recursive: true, force: true });
+});
