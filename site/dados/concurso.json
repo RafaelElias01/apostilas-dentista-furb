@@ -1,69 +1,18 @@
 {
-  "atualizadoEm": "04/12/2026",
+  "atualizadoEm": "06/12/2026",
   "avisoTopo": "Somente certames com inscrições abertas. Certames encerrados foram removidos. Prazos podem mudar; confirme o edital e o portal oficial antes de se inscrever.",
   "situacao": [
     {
-      "titulo": "Lebon Régis (SC): processo seletivo temporário",
-      "texto": "Processo Seletivo 05/2026 da Prefeitura, organizado pela SC Treinamentos. Odontólogo ACT: 1 vaga, 40 horas; inscrições até 05/12/2026 às 23h59. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
-      "encerraEm": "2026-12-05T23:59:00-03:00",
-      "cargos": [
-        {
-          "cargo": "Odontólogo ACT",
-          "vagas": "1 vaga",
-          "salario": "PENDENTE: o salário do cargo não aparece na matéria consultada",
-          "cargaHoraria": "40 horas por semana",
-          "requisitos": "PENDENTE: ver o edital"
-        }
-      ],
-      "detalhes": [
-        {
-          "rotulo": "Banca",
-          "valor": "SC Treinamentos"
-        },
-        {
-          "rotulo": "Regime",
-          "valor": "Contratação temporária"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 80,00 (nível superior)"
-        },
-        {
-          "rotulo": "Inscrições",
-          "valor": "De 19/11 a 05/12/2026, até 23h59, no site da SC Treinamentos"
-        },
-        {
-          "rotulo": "Pagamento da taxa",
-          "valor": "Até 07/12/2026"
-        },
-        {
-          "rotulo": "Data da prova",
-          "valor": "13/12/2026 (data provável), de manhã. Mesma data da prova de Navegantes."
-        },
-        {
-          "rotulo": "Validade",
-          "valor": "1 ano a partir da homologação, prorrogável uma vez por igual período"
-        }
-      ],
-      "fonteDados": "Matéria do PCI Concursos, consultada em 04/12/2026. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
-      "links": [
-        {
-          "texto": "Matéria do PCI Concursos (não oficial)",
-          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil"
-        }
-      ]
-    },
-    {
       "titulo": "Sede Nova (RS): inscrições abertas",
-      "texto": "Concurso Público 01/2026 da Prefeitura, banca Fundatec. Dentista: 1 vaga e cadastro de reserva; inscrições até 18/12/2026 às 17h. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
+      "texto": "Concurso Público 01/2026 da Prefeitura, banca Fundatec. Dentista: 1 vaga e cadastro de reserva, 44 horas por semana, vencimento básico de R$ 8.180,40; inscrições até 18/12/2026 às 17h.",
       "encerraEm": "2026-12-18T17:00:00-03:00",
       "cargos": [
         {
           "cargo": "Dentista",
-          "vagas": "1 vaga e cadastro de reserva",
-          "salario": "R$ 8.180,40 (vencimento básico), mais vale-alimentação de 40 VRM. PENDENTE de confirmação no edital.",
-          "cargaHoraria": "44 horas por semana. PENDENTE de confirmação no edital.",
-          "requisitos": "PENDENTE: ver o edital"
+          "vagas": "1 vaga e cadastro de reserva (Anexo I do edital)",
+          "salario": "Vencimento básico de R$ 8.180,40 (Anexo I). Vale-alimentação de 40 VRM por mês (item 1.2, Lei Municipal 2.306/2025); o valor do VRM em reais não consta no texto do edital.",
+          "cargaHoraria": "44 horas por semana (Anexo I)",
+          "requisitos": "Ensino Superior em Odontologia e registro no Conselho Regional da Classe (Anexo I)"
         }
       ],
       "detalhes": [
@@ -73,31 +22,51 @@
         },
         {
           "rotulo": "Regime",
-          "valor": "Estatutário"
+          "valor": "Estatutário (regime jurídico-administrativo estatutário)"
         },
         {
           "rotulo": "Taxa de inscrição",
-          "valor": "R$ 140,00"
+          "valor": "R$ 140,00 (nível superior)"
         },
         {
           "rotulo": "Inscrições",
-          "valor": "De 19/11 a 18/12/2026, até 17h do último dia, no site da Fundatec"
+          "valor": "De 19/11 a 18/12/2026, até as 17h do último dia (item 3.1.4), só pela internet, no site da Fundatec (www.fundatec.org.br)"
         },
         {
           "rotulo": "Pagamento da taxa",
-          "valor": "Até 21/12/2026"
+          "valor": "Boleto pago até 21/12/2026"
+        },
+        {
+          "rotulo": "Prova",
+          "valor": "Só prova objetiva, eliminatória e classificatória (prova de títulos e prova prática não valem para Dentista). 40 questões: Língua Portuguesa 5, Legislação 5, Conhecimentos Gerais 5, Matemática/Raciocínio Lógico 5 e Conhecimentos Específicos 20."
+        },
+        {
+          "rotulo": "Pontuação",
+          "valor": "Cada questão dos quatro primeiros componentes vale 1 ponto e cada uma de Específicos vale 4. Total de 100 pontos."
+        },
+        {
+          "rotulo": "Nota mínima",
+          "valor": "50 pontos de 100, com pelo menos 1 acerto em cada um dos quatro primeiros componentes e 5 acertos em Específicos"
         },
         {
           "rotulo": "Data da prova",
-          "valor": "24/01/2027 (data prevista)"
+          "valor": "24/01/2027 (data provável). Data, hora e local saem no edital de 15/01/2027."
         },
         {
           "rotulo": "Validade",
-          "valor": "2 anos a partir da homologação, prorrogável uma vez por igual período"
+          "valor": "2 anos a partir do edital de homologação do resultado final, prorrogável uma vez por igual período (item 17.1)"
+        },
+        {
+          "rotulo": "Próximas datas",
+          "valor": "Fim das inscrições 18/12; boleto até 21/12; inscritos 05/01/2027; local da prova 15/01; prova 24/01; gabarito preliminar 26/01; gabarito definitivo 22/02; notas preliminares 03/03; notas definitivas 12/03; homologação 23/03/2027. A Fundatec pode mudar o cronograma."
         }
       ],
-      "fonteDados": "Matérias do PCI Concursos e do OdonConcursos, consultadas em 04/12/2026. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
+      "fonteDados": "Edital de Abertura do Concurso Público nº 01/2026 de Sede Nova (Fundatec, Mod88 de 19/11/2026, Rev 05; 80 páginas), lido inteiro em 06/12/2026 em cópia em PDF hospedada no agregador Agrobase (com a marca do PCI Concursos). O site da Fundatec bloqueia consulta automática e o da prefeitura não abriu, então o arquivo original não foi conferido: confirme no site da Fundatec se houve retificação antes de pagar a taxa.",
       "links": [
+        {
+          "texto": "Edital de Abertura (cópia em PDF, não oficial)",
+          "url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Prefeitura-de-Sede-Nova-Edital.pdf"
+        },
         {
           "texto": "Matéria do OdonConcursos (não oficial)",
           "url": "https://odonconcursos.com.br/noticias.aspx?id=ZHNGUURwbUdFZTQ9"
@@ -236,15 +205,15 @@
     },
     {
       "titulo": "Passos Maia (SC): processo seletivo temporário",
-      "texto": "Processo Seletivo 01/2026 da Prefeitura, organizado pela SC Treinamentos. Cirurgião-Dentista: cadastro de reserva; inscrições até 21/12/2026 às 23h59. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
+      "texto": "Processo Seletivo 01/2026 da Prefeitura, organizado pela SC Treinamentos. Cirurgião-Dentista: cadastro de reserva, 20 ou 40 horas por semana, vencimento de R$ 6.804,86 (para 40 h); inscrições até 21/12/2026 às 23h59.",
       "encerraEm": "2026-12-21T23:59:00-03:00",
       "cargos": [
         {
           "cargo": "Cirurgião-Dentista",
-          "vagas": "Cadastro de reserva",
-          "salario": "PENDENTE: o salário do cargo não aparece na matéria consultada",
-          "cargaHoraria": "PENDENTE: ver o edital",
-          "requisitos": "PENDENTE: ver o edital"
+          "vagas": "Cadastro de reserva (sem vaga imediata)",
+          "salario": "R$ 6.804,86 por 40 horas semanais. Para 20 horas o salário é proporcional (item 2.1 do edital).",
+          "cargaHoraria": "20 ou 40 horas por semana. A carga é definida conforme a necessidade e o interesse público, respeitada a ordem de classificação (item 2.1).",
+          "requisitos": "Graduação em Odontologia, com registro no órgão fiscalizador do exercício da profissão"
         }
       ],
       "detalhes": [
@@ -254,34 +223,62 @@
         },
         {
           "rotulo": "Regime",
-          "valor": "Contratação temporária"
+          "valor": "Contratação por tempo determinado (excepcional interesse público) e formação de cadastro de reserva"
         },
         {
           "rotulo": "Taxa de inscrição",
-          "valor": "De R$ 80,00 a R$ 130,00, conforme o cargo. PENDENTE: valor do cargo de dentista."
+          "valor": "R$ 130,00"
         },
         {
           "rotulo": "Inscrições",
-          "valor": "De 1º/12 a 21/12/2026, até 23h59, no site da SC Treinamentos"
+          "valor": "De 01/12 a 21/12/2026, até 23h59 do último dia, pelo portal da SC Treinamentos"
         },
         {
           "rotulo": "Pagamento da taxa",
-          "valor": "Até 22/12/2026"
+          "valor": "Boleto pago até 22/12/2026"
+        },
+        {
+          "rotulo": "Isenção da taxa",
+          "valor": "Pedidos de 01/12 a 10/12/2026, para doadores de medula óssea e inscritos no CadÚnico"
+        },
+        {
+          "rotulo": "Prova",
+          "valor": "Só prova objetiva, eliminatória e classificatória (Dentista não tem prova prática nem de títulos). 25 questões de 4 alternativas: Língua Portuguesa 5, Matemática 5, Conhecimentos Gerais e Atualidades 5 e Conhecimentos Específicos 10 (técnicos do cargo, legislação e informática)."
+        },
+        {
+          "rotulo": "Pontuação",
+          "valor": "Português, Matemática e Gerais valem 0,30 por questão; Específicos valem 0,55. Total 10,00."
+        },
+        {
+          "rotulo": "Nota mínima",
+          "valor": "3,00 pontos (30%) na prova objetiva"
         },
         {
           "rotulo": "Data da prova",
-          "valor": "09/01/2027 (data prevista)"
+          "valor": "09/01/2027 (data provável), sábado. O horário sai junto com o local, em 06/01/2027."
+        },
+        {
+          "rotulo": "Duração",
+          "valor": "No máximo 2h30 (item 6.2.1)"
         },
         {
           "rotulo": "Validade",
-          "valor": "2 anos a partir da homologação, prorrogável uma vez por igual período"
+          "valor": "2 anos a partir da homologação do resultado final, prorrogável uma vez por igual período (item 10.1)"
+        },
+        {
+          "rotulo": "Próximas datas",
+          "valor": "Isentos 14/12; fim das inscrições 21/12; boleto até 22/12; inscritos 29/12; homologação e local da prova 06/01/2027; prova 09/01; gabarito provisório 10/01 (após as 20h); gabarito oficial e notas 19/01; resultado final a partir de 25/01/2027. O cronograma pode mudar."
         }
       ],
-      "fonteDados": "Matéria do PCI Concursos, consultada em 04/12/2026. PENDENTE: dado visto só em site de notícias de concursos; o edital oficial não foi aberto. Confirme antes de pagar a taxa.",
+      "fonteDados": "Edital de Processo Seletivo nº 01/2026 de Passos Maia (85 páginas), PDF do Edital de Abertura de 01/12/2026 baixado do portal oficial da SC Treinamentos (edital/ver/816) e lido em 06/12/2026; o texto é idêntico ao da cópia do agregador. Até esta data o portal não lista retificações.",
       "links": [
         {
-          "texto": "Matéria do PCI Concursos (não oficial)",
-          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520"
+          "texto": "Edital oficial (página no portal da SC Treinamentos)",
+          "url": "https://portal.sctreinamentos.selecao.site/edital/ver/816"
+        },
+        {
+          "texto": "Edital de Abertura (PDF oficial)",
+          "url": "https://sctreinamentos.selecao.site/arquivo.php?file=edital/1/816/8f55ecdf63f5696866c2afb9e72b7e03.pdf"
         }
       ]
     },
