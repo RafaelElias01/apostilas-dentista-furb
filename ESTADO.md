@@ -144,3 +144,5 @@ Scripts de conferência na pasta scratchpad da sessão, fora do repo.
 1. Reconferir Navegantes na véspera do fim das inscrições (25/11/2026, 23h59) e pagamento da taxa (26/11/2026).
 2. Acompanhar o portal da FURB por edital de Blumenau ou Balneário Camboriú.
 3. Se novos editais forem abertos ou se as fontes fechadas forem disponibilizadas, incorporar aos JSONs e regerar os PDFs correspondentes.
+
+07/12/2026 (sessão de 06/12): PR #13 (gerador de PDF com perfil próprio do Chrome + espera do arquivo; teste (3) passa com Chrome aberto) e PR (textos da aba Concurso >= 16 px, teste em tests/site-concurso.test.mjs) abertos; merge pendente (o classificador negou o merge do #13).

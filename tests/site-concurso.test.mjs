@@ -204,3 +204,14 @@ test('dados: incentivo a qualificacao do IFFar = 30/52/75% (Lei 15.141/2025, con
   assert.match(item.valor, /mestrado 52%/);
   assert.match(item.valor, /doutorado 75%/);
 });
+
+test('aba Concurso: nenhuma regra .cc-*, .suave ou .rodape usa fonte menor que 1rem (regra do dono: texto >= 16 px)', () => {
+  const css = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'site', 'estilo.css'), 'utf8');
+  const ruins = [];
+  for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    const seletor = m[1].trim();
+    if (!/\.cc-|\.suave|\.rodape/.test(seletor)) continue;
+    for (const f of m[2].matchAll(/font-size:\s*([\d.]+)rem/g)) if (parseFloat(f[1]) < 1) ruins.push(`${seletor} -> ${f[1]}rem`);
+  }
+  assert.deepEqual(ruins, []);
+});

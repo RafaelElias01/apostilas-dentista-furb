@@ -71,7 +71,7 @@ main { padding-top: 16px; padding-bottom: 32px; }
 h1 { font-size: 1.4rem; margin: 0 0 12px; line-height: 1.25; }
 h2 { font-size: 1.15rem; margin: 24px 0 8px; }
 h3 { font-size: 1rem; margin: 16px 0 6px; }
-.rodape { color: var(--suave); font-size: 0.85rem; padding-bottom: 32px; }
+.rodape { color: var(--suave); font-size: 1rem; padding-bottom: 32px; }
 
 .card { background: var(--card); border: 1px solid var(--borda); border-radius: 10px; padding: 14px; margin: 12px 0; }
 .concurso-links {
@@ -101,7 +101,7 @@ h3 { font-size: 1rem; margin: 16px 0 6px; }
 }
 .aviso { background: var(--aviso-bg); color: var(--aviso); border: 1px solid var(--aviso); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
 .aviso p { margin: 4px 0; }
-.suave { color: var(--suave); font-size: 0.9rem; }
+.suave { color: var(--suave); font-size: 1rem; }
 .tag { display: inline-block; font-size: 0.8rem; border: 1px solid var(--borda); border-radius: 999px; padding: 1px 8px; margin: 0 4px 4px 0; color: var(--suave); }
 .tag.ok { color: var(--ok); border-color: var(--ok); }
 .tag.erro { color: var(--erro); border-color: var(--erro); }
@@ -328,7 +328,7 @@ ul.lista { padding-left: 1.2rem; }
 .cc-selo {
   margin: 0; align-self: flex-start; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
   padding: 6px 12px; border-radius: 10px; border: 1px solid var(--acento); color: var(--texto); background: var(--bg);
-  font-size: 0.92rem; line-height: 1.35;
+  font-size: 1rem; line-height: 1.35;
 }
 .cc-selo-data { font-weight: 700; }
 .cc-selo-falta { font-weight: 700; color: var(--acento); }
@@ -337,18 +337,18 @@ ul.lista { padding-left: 1.2rem; }
 .cc-texto { margin: 12px 0; }
 .cc-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
 .cc-chip { min-width: 0; background: var(--bg); border: 1px solid var(--borda); border-radius: 10px; padding: 8px 10px; }
-.cc-chip dt { font-size: 0.78rem; font-weight: 700; color: var(--suave); text-transform: uppercase; letter-spacing: 0.03em; }
+.cc-chip dt { font-size: 1rem; font-weight: 700; color: var(--suave); text-transform: uppercase; letter-spacing: 0.03em; }
 .cc-chip dd { margin: 2px 0 0; font-weight: 700; line-height: 1.3; overflow-wrap: break-word; }
 .cc-chip:first-child { grid-column: 1 / -1; } /* salário (ou o 1º número) em destaque, linha inteira */
 .cc-chip:first-child dd { font-size: 1.15rem; }
-.cc-sub { font-size: 0.95rem; margin: 16px 0 8px; }
+.cc-sub { font-size: 1rem; margin: 16px 0 8px; }
 .cc-cargos { display: grid; gap: 10px; }
 .cc-cargo { border: 1px solid var(--borda); border-left: 4px solid var(--acento); border-radius: 10px; padding: 10px 12px; }
 .cc-cargo-nome { margin: 0 0 6px; font-weight: 700; }
 .cc-dl { margin: 0; }
 .cc-par { padding: 8px 0; border-top: 1px solid var(--borda); }
 .cc-par:first-child { border-top: 0; }
-.cc-dl dt { font-size: 0.85rem; font-weight: 700; color: var(--suave); }
+.cc-dl dt { font-size: 1rem; font-weight: 700; color: var(--suave); }
 .cc-dl dd { margin: 2px 0 0; overflow-wrap: break-word; }
 .cc-detalhes { margin: 14px 0 0; border: 1px solid var(--borda); border-radius: 10px; padding: 0 12px; }
 .cc-detalhes > summary { font-weight: 700; color: var(--acento); padding: 10px 0; display: flex; align-items: center; }
@@ -358,14 +358,14 @@ ul.lista { padding-left: 1.2rem; }
 .cc-detalhes > summary { list-style: none; }
 .cc-detalhes[open] { padding-bottom: 8px; }
 .cc-pendente { background: var(--aviso-bg); color: var(--aviso); border: 1px solid var(--aviso); border-radius: 4px; padding: 0 4px; font-weight: 700; }
-.cc-fonte { color: var(--suave); font-size: 0.82rem; margin: 14px 0 0; }
+.cc-fonte { color: var(--suave); font-size: 1rem; margin: 14px 0 0; }
 .cc-links { margin-top: 16px; }
 @media (min-width: 560px) {
   .cc-certame { padding: 18px 20px; }
   .cc-chips { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
   .cc-chip:first-child { grid-column: auto; }
   .cc-par { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 12px; }
-  .cc-dl dt { font-size: 0.9rem; }
+  .cc-dl dt { font-size: 1rem; }
   .cc-dl dd { margin: 0; }
 }
 @media (min-width: 768px) {
