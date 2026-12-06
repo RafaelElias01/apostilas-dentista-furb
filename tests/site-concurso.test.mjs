@@ -205,12 +205,19 @@ test('dados: incentivo a qualificacao do IFFar = 30/52/75% (Lei 15.141/2025, con
   assert.match(item.valor, /doutorado 75%/);
 });
 
-test('site: nenhuma regra de estilo.css usa fonte menor que 1rem (regra do dono: texto >= 16 px)', () => {
-  const css = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'site', 'estilo.css'), 'utf8');
+test('site: nenhuma fonte de estilo.css fica abaixo de 16 px (rem, em, px, %, palavras-chave e atalho font:)', () => {
+  const css = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'site', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   const ruins = [];
+  const px = (v, un) => ({ rem: v * 16, em: v * 16, px: v, '%': v * 0.16, pt: v * 4 / 3 })[un];
+  const confere = (valor, onde) => {
+    const n = valor.trim().match(/^([\d.]+)(rem|em|px|%|pt)$/);
+    if (n) { if (px(parseFloat(n[1]), n[2]) < 16) ruins.push(`${onde} -> ${valor}`); return; }
+    if (/^(xx-small|x-small|small|smaller|medium)$/.test(valor.trim())) ruins.push(`${onde} -> ${valor}`);
+  };
   for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
     const seletor = m[1].trim();
-    for (const f of m[2].matchAll(/font-size:\s*([\d.]+)rem/g)) if (parseFloat(f[1]) < 1) ruins.push(`${seletor} -> ${f[1]}rem`);
+    for (const f of m[2].matchAll(/font-size:\s*([^;}]+)/g)) confere(f[1], seletor);
+    for (const f of m[2].matchAll(/(?:^|[;\s])font:\s*(?:[a-z-]+\s+)*?([\d.]+(?:rem|em|px|%|pt))(?:\/|\s)/g)) confere(f[1], seletor + ' (font:)');
   }
   assert.deepEqual(ruins, []);
 });
