@@ -1,287 +1,7 @@
 {
-  "atualizadoEm": "06/12/2026",
+  "atualizadoEm": "24/12/2026",
   "avisoTopo": "Somente certames com inscrições abertas. Certames encerrados foram removidos. Prazos podem mudar; confirme o edital e o portal oficial antes de se inscrever.",
   "situacao": [
-    {
-      "titulo": "Sede Nova (RS): inscrições abertas",
-      "texto": "Concurso Público 01/2026 da Prefeitura, banca Fundatec. Dentista: 1 vaga e cadastro de reserva, 44 horas por semana, vencimento básico de R$ 8.180,40; inscrições até 18/12/2026 às 17h.",
-      "encerraEm": "2026-12-18T17:00:00-03:00",
-      "cargos": [
-        {
-          "cargo": "Dentista",
-          "vagas": "1 vaga e cadastro de reserva (Anexo I do edital)",
-          "salario": "Vencimento básico de R$ 8.180,40 (Anexo I). Vale-alimentação de 40 VRM por mês (item 1.2, Lei Municipal 2.306/2025); o valor do VRM em reais não consta no texto do edital.",
-          "cargaHoraria": "44 horas por semana (Anexo I)",
-          "requisitos": "Ensino Superior em Odontologia e registro no Conselho Regional da Classe (Anexo I)"
-        }
-      ],
-      "detalhes": [
-        {
-          "rotulo": "Banca",
-          "valor": "Fundatec"
-        },
-        {
-          "rotulo": "Regime",
-          "valor": "Estatutário (regime jurídico-administrativo estatutário)"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 140,00 (nível superior)"
-        },
-        {
-          "rotulo": "Inscrições",
-          "valor": "De 19/11 a 18/12/2026, até as 17h do último dia (item 3.1.4), só pela internet, no site da Fundatec (www.fundatec.org.br)"
-        },
-        {
-          "rotulo": "Pagamento da taxa",
-          "valor": "Boleto pago até 21/12/2026"
-        },
-        {
-          "rotulo": "Prova",
-          "valor": "Só prova objetiva, eliminatória e classificatória (prova de títulos e prova prática não valem para Dentista). 40 questões: Língua Portuguesa 5, Legislação 5, Conhecimentos Gerais 5, Matemática/Raciocínio Lógico 5 e Conhecimentos Específicos 20."
-        },
-        {
-          "rotulo": "Pontuação",
-          "valor": "Cada questão dos quatro primeiros componentes vale 1 ponto e cada uma de Específicos vale 4. Total de 100 pontos."
-        },
-        {
-          "rotulo": "Nota mínima",
-          "valor": "50 pontos de 100, com pelo menos 1 acerto em cada um dos quatro primeiros componentes e 5 acertos em Específicos"
-        },
-        {
-          "rotulo": "Data da prova",
-          "valor": "24/01/2027 (data provável). Data, hora e local saem no edital de 15/01/2027."
-        },
-        {
-          "rotulo": "Validade",
-          "valor": "2 anos a partir do edital de homologação do resultado final, prorrogável uma vez por igual período (item 17.1)"
-        },
-        {
-          "rotulo": "Próximas datas",
-          "valor": "Fim das inscrições 18/12; boleto até 21/12; inscritos 05/01/2027; local da prova 15/01; prova 24/01; gabarito preliminar 26/01; gabarito definitivo 22/02; notas preliminares 03/03; notas definitivas 12/03; homologação 23/03/2027. A Fundatec pode mudar o cronograma."
-        }
-      ],
-      "fonteDados": "Edital de Abertura do Concurso Público nº 01/2026 de Sede Nova (Fundatec, Mod88 de 19/11/2026, Rev 05; 80 páginas), lido inteiro em 06/12/2026 em cópia em PDF hospedada no agregador Agrobase (com a marca do PCI Concursos). O site da Fundatec bloqueia consulta automática e o da prefeitura não abriu, então o arquivo original não foi conferido: confirme no site da Fundatec se houve retificação antes de pagar a taxa.",
-      "links": [
-        {
-          "texto": "Edital de Abertura (cópia em PDF, não oficial)",
-          "url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Prefeitura-de-Sede-Nova-Edital.pdf"
-        },
-        {
-          "texto": "Matéria do OdonConcursos (não oficial)",
-          "url": "https://odonconcursos.com.br/noticias.aspx?id=ZHNGUURwbUdFZTQ9"
-        },
-        {
-          "texto": "Matéria do PCI Concursos (não oficial)",
-          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-abre-concurso-publico-e-processo-seletivo-com-diversas-vagas"
-        }
-      ]
-    },
-    {
-      "titulo": "IFFar (RS): inscrições abertas",
-      "texto": "Concurso do Instituto Federal Farroupilha (Edital 406/2026), banca Fundatec. Odontólogo: 4 vagas, 40 horas por semana, vencimento básico de R$ 5.215,39; inscrições até 21/12/2026 às 17h.",
-      "encerraEm": "2026-12-21T17:00:00-03:00",
-      "cargos": [
-        {
-          "cargo": "Odontólogo (nível E, Técnico-Administrativo em Educação)",
-          "vagas": "4 vagas imediatas: 3 de ampla concorrência e 1 reservada para pessoas negras; nenhuma para pessoas com deficiência, indígenas ou quilombolas (resultado do sorteio de 18/11/2026, Edital nº 434/2026)",
-          "salario": "Vencimento básico de R$ 5.215,39. O auxílio-alimentação de R$ 1.192,00 é pago à parte. O edital não informa remuneração total.",
-          "cargaHoraria": "40 horas por semana, em dois turnos (manhã, tarde e/ou noite), inclusive aos sábados",
-          "requisitos": "Graduação em Odontologia (diploma registrado, curso reconhecido pelo MEC) e registro profissional ativo no conselho competente. Ter 18 anos na posse."
-        }
-      ],
-      "detalhes": [
-        {
-          "rotulo": "Banca",
-          "valor": "Fundatec"
-        },
-        {
-          "rotulo": "Regime",
-          "valor": "Servidor federal estatutário (Lei nº 8.112/1990)"
-        },
-        {
-          "rotulo": "Lotação",
-          "valor": "Reitoria ou qualquer campus do IFFar, conforme a necessidade e a classificação"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 120,00"
-        },
-        {
-          "rotulo": "Inscrições",
-          "valor": "De 19/11 a 21/12/2026, até as 17h do último dia. Só pela internet, no site da Fundatec (www.fundatec.org.br)."
-        },
-        {
-          "rotulo": "Pagamento da taxa",
-          "valor": "Boleto pago até 22/12/2026"
-        },
-        {
-          "rotulo": "Isenção da taxa",
-          "valor": "Pedidos de 19/11 a 24/11/2026 (prazo encerrado). Resultado preliminar em 03/12 e definitivo em 16/12/2026."
-        },
-        {
-          "rotulo": "Prova",
-          "valor": "Só prova objetiva, eliminatória e classificatória. 50 questões com 4 alternativas (A a D)."
-        },
-        {
-          "rotulo": "Questões e pontuação",
-          "valor": "Língua Portuguesa 10, Legislação 15 e Conhecimentos Específicos 25. Cada questão vale 2 pontos, total de 100."
-        },
-        {
-          "rotulo": "Nota mínima",
-          "valor": "50 pontos de 100, com pelo menos 2 acertos em Português, 2 em Legislação e 5 em Específicos"
-        },
-        {
-          "rotulo": "Data da prova",
-          "valor": "31/01/2027 (data provável), domingo, turno da manhã. Pode passar para sábado."
-        },
-        {
-          "rotulo": "Duração",
-          "valor": "3h30"
-        },
-        {
-          "rotulo": "Local da prova",
-          "valor": "Santa Maria/RS, em princípio. Pode ir para outras cidades da região. Data, hora e local para consulta em 22/01/2027."
-        },
-        {
-          "rotulo": "Outras etapas",
-          "valor": "Não há outra etapa de avaliação. Para cotistas negros, há verificação da autodeclaração em 20 e/ou 21/03/2027."
-        },
-        {
-          "rotulo": "Validade",
-          "valor": "2 anos a partir da homologação, prorrogável uma vez por mais 2"
-        },
-        {
-          "rotulo": "Próximas datas",
-          "valor": "Isenção preliminar 03/12; isenção definitiva 16/12; fim das inscrições 21/12; boleto até 22/12/2026; inscritos 05/01; consulta do local 22/01; prova 31/01; gabarito preliminar 01/02; gabarito definitivo 23/02; notas preliminares 26/02; notas definitivas 08/03; homologação 07/04/2027. A Fundatec pode mudar o cronograma."
-        },
-        {
-          "rotulo": "Auxílio-alimentação",
-          "valor": "R$ 1.192,00 (jornada de 40 horas)"
-        },
-        {
-          "rotulo": "Auxílio pré-escolar",
-          "valor": "R$ 526,64"
-        },
-        {
-          "rotulo": "Outros benefícios",
-          "valor": "Auxílio-transporte e assistência à saúde suplementar, na forma da lei (sem valor no edital)"
-        },
-        {
-          "rotulo": "Incentivo à qualificação",
-          "valor": "Pago sobre o padrão de vencimento a quem tiver escolaridade superior à exigida pelo cargo (art. 12-A da Lei nº 11.091/2005): especialização (360 h ou mais) 30%, mestrado 52% e doutorado 75% (Anexo IV, na redação dada pela Lei nº 15.141/2025). Não acumulável."
-        }
-      ],
-      "fonteDados": "Edital nº 406/2026 do IFFar (PDF oficial, Rev 10 de 12/11/2026), conferido em 26/11/2026; Edital nº 434/2026 (resultado do sorteio complementar das vagas reservadas e retificação do Anexo I, DOU de 25/11/2026), conferido em 27/11/2026; e Editais nº 437/2026 e 440/2026, conferidos em 30/11/2026 nos PDFs publicados pelo IFFar. O vencimento básico do nível E permanece R$ 5.215,39; as alterações de requisito desses dois editais são do cargo Técnico de Laboratório/Área Biologia. Os percentuais do incentivo foram confirmados em 28/11/2026 na Lei nº 15.141/2025, art. 132 e Anexo CCXXIII (Anexo IV da Lei nº 11.091/2005), conforme publicação oficial do Senado. A Fundatec segue bloqueando consulta automática com desafio AWS WAF; a página oficial de concursos do IFFar foi usada para localizar as publicações e mostrava o Edital nº 440/2026 como a publicação mais recente do certame.",
-      "monitorar": [
-        "https://www.iffarroupilha.edu.br/editais-concursos"
-      ],
-      "links": [
-        {
-          "texto": "Edital oficial",
-          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/48859-edital-n%C2%BA-406-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar"
-        },
-        {
-          "texto": "Anexo do edital",
-          "url": "https://www.iffarroupilha.edu.br/component/k2/attachments/download/60771/6db1a9c7c5589cf415840c0d8e9c79d5"
-        },
-        {
-          "texto": "Resultado do sorteio das vagas (Edital 434/2026)",
-          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49039-edital-n%C2%BA-434-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-resultado-do-sorteio-p%C3%BAblico-complementar"
-        },
-        {
-          "texto": "Retificação do edital (Edital 437/2026)",
-          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49040-edital-n%C2%BA-437-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-retifica%C3%A7%C3%A3o-do-edital-de-abertura"
-        },
-        {
-          "texto": "2ª retificação do edital (Edital 440/2026)",
-          "url": "https://www.iffarroupilha.edu.br/editais-reitoria/item/49070-edital-n%C2%BA-440-2026-concurso-p%C3%BAblico-de-t%C3%A9cnicos-administrativos-em-educa%C3%A7%C3%A3o-do-iffar-2%C2%AA-retifica%C3%A7%C3%A3o-do-edital-de-abertura"
-        },
-        {
-          "texto": "Lei nº 15.141/2025 (Anexo CCXXIII, fonte oficial do Senado)",
-          "url": "https://legis.senado.gov.br/norma/40946961"
-        }
-      ]
-    },
-    {
-      "titulo": "Passos Maia (SC): processo seletivo temporário",
-      "texto": "Processo Seletivo 01/2026 da Prefeitura, organizado pela SC Treinamentos. Cirurgião-Dentista: cadastro de reserva, 20 ou 40 horas por semana, vencimento de R$ 6.804,86 (para 40 h); inscrições até 21/12/2026 às 23h59.",
-      "encerraEm": "2026-12-21T23:59:00-03:00",
-      "cargos": [
-        {
-          "cargo": "Cirurgião-Dentista",
-          "vagas": "Cadastro de reserva (sem vaga imediata)",
-          "salario": "R$ 6.804,86 por 40 horas semanais. Para 20 horas o salário é proporcional (item 2.1 do edital).",
-          "cargaHoraria": "20 ou 40 horas por semana. A carga é definida conforme a necessidade e o interesse público, respeitada a ordem de classificação (item 2.1).",
-          "requisitos": "Graduação em Odontologia, com registro no órgão fiscalizador do exercício da profissão"
-        }
-      ],
-      "detalhes": [
-        {
-          "rotulo": "Banca",
-          "valor": "SC Treinamentos"
-        },
-        {
-          "rotulo": "Regime",
-          "valor": "Contratação por tempo determinado (excepcional interesse público) e formação de cadastro de reserva"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 130,00"
-        },
-        {
-          "rotulo": "Inscrições",
-          "valor": "De 01/12 a 21/12/2026, até 23h59 do último dia, pelo portal da SC Treinamentos"
-        },
-        {
-          "rotulo": "Pagamento da taxa",
-          "valor": "Boleto pago até 22/12/2026"
-        },
-        {
-          "rotulo": "Isenção da taxa",
-          "valor": "Pedidos de 01/12 a 10/12/2026, para doadores de medula óssea e inscritos no CadÚnico"
-        },
-        {
-          "rotulo": "Prova",
-          "valor": "Só prova objetiva, eliminatória e classificatória (Dentista não tem prova prática nem de títulos). 25 questões de 4 alternativas: Língua Portuguesa 5, Matemática 5, Conhecimentos Gerais e Atualidades 5 e Conhecimentos Específicos 10 (técnicos do cargo, legislação e informática)."
-        },
-        {
-          "rotulo": "Pontuação",
-          "valor": "Português, Matemática e Gerais valem 0,30 por questão; Específicos valem 0,55. Total 10,00."
-        },
-        {
-          "rotulo": "Nota mínima",
-          "valor": "3,00 pontos (30%) na prova objetiva"
-        },
-        {
-          "rotulo": "Data da prova",
-          "valor": "09/01/2027 (data provável), sábado. O horário sai junto com o local, em 06/01/2027."
-        },
-        {
-          "rotulo": "Duração",
-          "valor": "No máximo 2h30 (item 6.2.1)"
-        },
-        {
-          "rotulo": "Validade",
-          "valor": "2 anos a partir da homologação do resultado final, prorrogável uma vez por igual período (item 10.1)"
-        },
-        {
-          "rotulo": "Próximas datas",
-          "valor": "Isentos 14/12; fim das inscrições 21/12; boleto até 22/12; inscritos 29/12; homologação e local da prova 06/01/2027; prova 09/01; gabarito provisório 10/01 (após as 20h); gabarito oficial e notas 19/01; resultado final a partir de 25/01/2027. O cronograma pode mudar."
-        }
-      ],
-      "fonteDados": "Edital de Processo Seletivo nº 01/2026 de Passos Maia (85 páginas), PDF do Edital de Abertura de 01/12/2026 baixado do portal oficial da SC Treinamentos (edital/ver/816) e lido em 06/12/2026; o texto é idêntico ao da cópia do agregador. Até esta data o portal não lista retificações.",
-      "links": [
-        {
-          "texto": "Edital oficial (página no portal da SC Treinamentos)",
-          "url": "https://portal.sctreinamentos.selecao.site/edital/ver/816"
-        },
-        {
-          "texto": "Edital de Abertura (PDF oficial)",
-          "url": "https://sctreinamentos.selecao.site/arquivo.php?file=edital/1/816/8f55ecdf63f5696866c2afb9e72b7e03.pdf"
-        }
-      ]
-    },
     {
       "titulo": "Chapecó (SC): inscrições de 07/12 a 07/01",
       "texto": "Concurso Público 003/2026 da Prefeitura, banca Instituto Objetiva. Cirurgião Dentista: 31 vagas e cadastro de reserva, 20 horas por semana, valor inicial de R$ 5.258,17; inscrições de 07/12/2026 (13h) a 07/01/2027 (13h).",
@@ -356,7 +76,113 @@
           "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf"
         }
       ]
+    },
+    {
+      "titulo": "Ituporanga (SC): processo seletivo (PENDENTE de conferência no edital)",
+      "texto": "Processo Seletivo Edital nº 002/2026 (Empregos Públicos) da Prefeitura, organizado pelo Instituto Tupy. Cirurgião-dentista: cadastro de reserva, 40 horas por semana, salário de R$ 8.585,88; inscrições até 30/12/2026 às 20h. PENDENTE: dados vindos só de sites de notícias; o edital oficial não pôde ser aberto.",
+      "encerraEm": "2026-12-30T20:00:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Cirurgião-dentista",
+          "vagas": "Cadastro de reserva (PENDENTE: confirmar no edital)",
+          "salario": "R$ 8.585,88 (PENDENTE: só em notícias)",
+          "cargaHoraria": "40 horas por semana (PENDENTE)",
+          "requisitos": "PENDENTE: não conferido no edital"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "Instituto Tupy (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Regime",
+          "valor": "Contratação temporária, cadastro de reserva (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Taxa de inscrição",
+          "valor": "R$ 100,00 para nível superior (PENDENTE)"
+        },
+        {
+          "rotulo": "Inscrições",
+          "valor": "De 10h de 17/12/2026 às 20h de 30/12/2026, pelo site do Instituto Tupy (PENDENTE)"
+        },
+        {
+          "rotulo": "Pagamento da taxa",
+          "valor": "Até 04/01/2027 (PENDENTE)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "30/01/2027 (PENDENTE: segundo notícias)"
+        }
+      ],
+      "fonteDados": "Só notícias, consultadas em 24/12/2026 (PCI Concursos, Concursos no Brasil e Concursos SC). O edital oficial no portal do Instituto Tupy e no site da prefeitura NÃO foi aberto (o endereço não é acessível a partir do ambiente desta rotina). Confirme tudo no edital antes de se inscrever. Atenção: o Concurso Público 002/2026 de Ituporanga (inscrições de julho/agosto) é outro certame.",
+      "links": [
+        {
+          "texto": "Notícia do Concursos no Brasil (não oficial)",
+          "url": "https://concursosnobrasil.com/concursos/sc/2026/12/17/processo-seletivo-ituporanga-em-sc-prefeitura-publica-3-editais"
+        },
+        {
+          "texto": "Notícia do PCI Concursos (não oficial)",
+          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos"
+        },
+        {
+          "texto": "Portal do Instituto Tupy (edital 86, oficial; não aberto nesta consulta)",
+          "url": "https://portal.institutotupy.com.br/edital/ver/86"
+        }
+      ]
+    },
+    {
+      "titulo": "São José dos Pinhais (PR): concurso público (PENDENTE de conferência no edital)",
+      "texto": "Concurso Público, Edital nº 545/2026 da Prefeitura, banca Instituto AOCP. Cirurgião-Dentista (código 404): 1 vaga e cadastro de reserva, 20 horas por semana, salário-base de R$ 5.727,13; inscrições de 14/12/2026 a 11/02/2027. PENDENTE: dados vindos de notícias; a hora do fim das inscrições e demais itens não foram conferidos no edital.",
+      "encerraEm": "2027-02-11T23:59:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Cirurgião-Dentista (código 404)",
+          "vagas": "1 vaga imediata e cadastro de reserva (PENDENTE)",
+          "salario": "R$ 5.727,13 (salário-base; PENDENTE)",
+          "cargaHoraria": "20 horas por semana (PENDENTE)",
+          "requisitos": "PENDENTE: notícias citam curso superior em Odontologia e registro no CRO; conferir no edital"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "Instituto AOCP (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Taxa de inscrição",
+          "valor": "R$ 100,00 (PENDENTE)"
+        },
+        {
+          "rotulo": "Inscrições",
+          "valor": "De 14/12/2026 a 11/02/2027, só pela internet, no site do Instituto AOCP; horário do último dia PENDENTE"
+        },
+        {
+          "rotulo": "Isenção da taxa",
+          "valor": "Pedidos até 16/12/2026 (prazo encerrado)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "04/04/2027, em Curitiba (PENDENTE: segundo notícias)"
+        }
+      ],
+      "fonteDados": "Só notícias, consultadas em 24/12/2026 (Aprova Concursos, Agrobase, Meu Preparatório, entre outras). O edital oficial (Diário Oficial Eletrônico, edição 2212, no site da prefeitura) e o site do Instituto AOCP NÃO foram abertos (os endereços não são acessíveis a partir do ambiente desta rotina). Confirme tudo no edital antes de se inscrever.",
+      "links": [
+        {
+          "texto": "Edital nº 545/2026 no Diário Oficial (oficial; não aberto nesta consulta)",
+          "url": "https://www.sjp.pr.gov.br/wp-content/uploads/2026/12/edital-de-concurso-publico-no-545-de-2026.pdf"
+        },
+        {
+          "texto": "Notícia do Agrobase (não oficial)",
+          "url": "https://www.agrobase.com.br/concursos/2026/prefeitura-sao-jose-dos-pinhais-pr-concurso-545-2026/"
+        },
+        {
+          "texto": "Notícia do Aprova Concursos (não oficial)",
+          "url": "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/"
+        }
+      ]
     }
   ],
-  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 04/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
+  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 24/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
 }
