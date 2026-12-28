@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T10:10:37.672Z",
+  "geradoEm": "2026-12-28T10:10:15.474Z",
   "itens": {
     "Chapecó (SC): inscrições de 07/12 a 07/01": {
       "https://concursos.objetivas.com.br/informacoes/2650/": {
@@ -15,7 +15,7 @@
         "sha": "7dda4be17551cb31e7c5586c496296aeabab3acf573f0cd28d458279303ea681",
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.620Z"
+        "verificadoEm": "2026-12-28T10:10:15.439Z"
       },
       "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf": {
         "datas": [
@@ -50,7 +50,7 @@
         "sha": "2aa695e1dc9d06c6d98a1c9337352ce160b5e088e1fa8c1cafc5a89b02a8bbff",
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.661Z"
+        "verificadoEm": "2026-12-28T10:10:15.463Z"
       }
     },
     "Ituporanga (SC): processo seletivo (PENDENTE de conferência no edital)": {
@@ -60,7 +60,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.662Z"
+        "verificadoEm": "2026-12-28T10:10:15.464Z"
       },
       "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos": {
         "datas": null,
@@ -68,7 +68,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.663Z"
+        "verificadoEm": "2026-12-28T10:10:15.465Z"
       },
       "https://portal.institutotupy.com.br/edital/ver/86": {
         "datas": null,
@@ -76,7 +76,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.666Z"
+        "verificadoEm": "2026-12-28T10:10:15.467Z"
       }
     },
     "São José dos Pinhais (PR): concurso público (PENDENTE de conferência no edital)": {
@@ -86,7 +86,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.667Z"
+        "verificadoEm": "2026-12-28T10:10:15.468Z"
       },
       "https://www.agrobase.com.br/concursos/2026/prefeitura-sao-jose-dos-pinhais-pr-concurso-545-2026/": {
         "datas": null,
@@ -94,7 +94,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.669Z"
+        "verificadoEm": "2026-12-28T10:10:15.469Z"
       },
       "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/": {
         "datas": null,
@@ -102,7 +102,25 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-24T10:10:37.670Z"
+        "verificadoEm": "2026-12-28T10:10:15.470Z"
+      }
+    },
+    "Bom Jesus (SC): concurso público (PENDENTE de conferência no edital)": {
+      "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-28T10:10:15.471Z"
+      },
+      "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-prefeitura-de-bom-jesus-sc-abre-vagas-7-655-95539": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-28T10:10:15.472Z"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "24/12/2026",
+  "atualizadoEm": "28/12/2026",
   "avisoTopo": "Somente certames com inscrições abertas. Certames encerrados foram removidos. Prazos podem mudar; confirme o edital e o portal oficial antes de se inscrever.",
   "situacao": [
     {
@@ -182,7 +182,50 @@
           "url": "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/"
         }
       ]
+    },
+    {
+      "titulo": "Bom Jesus (SC): concurso público (PENDENTE de conferência no edital)",
+      "texto": "Concurso Público, Edital nº 01/2026 da Prefeitura, banca Aprender.com. Odontólogo: 1 vaga, 40 horas por semana, R$ 7.655,41; inscrições de 21/12/2026 (10h) a 19/01/2027 (14h). PENDENTE: dados vindos só de sites de notícias; o edital oficial não pôde ser aberto.",
+      "encerraEm": "2027-01-19T14:00:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Odontólogo",
+          "vagas": "1 vaga (PENDENTE: confirmar no edital)",
+          "salario": "R$ 7.655,41 (PENDENTE: só em notícias)",
+          "cargaHoraria": "40 horas por semana (PENDENTE)",
+          "requisitos": "Graduação em Odontologia (PENDENTE: conferir registro no CRO e demais requisitos no edital)"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "Aprender.com (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Taxa de inscrição",
+          "valor": "R$ 200,00 segundo uma notícia (PENDENTE; outra fala em R$ 80,00 a R$ 200,00 conforme o cargo)"
+        },
+        {
+          "rotulo": "Inscrições",
+          "valor": "De 10h de 21/12/2026 às 14h de 19/01/2027, pelo site da banca (PENDENTE)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "31/01/2027, às 8h30, em Bom Jesus (PENDENTE: segundo notícias)"
+        }
+      ],
+      "fonteDados": "Só notícias, consultadas em 28/12/2026 (PCI Concursos, Acheconcursos e Folha Qconcursos). O edital oficial (prefeitura e site da banca Aprender.com) NÃO foi aberto. Confirme tudo no edital antes de se inscrever. Atenção: Bom Jesus do Oeste (SC) e Bom Jesus (RS) são outros certames.",
+      "links": [
+        {
+          "texto": "Notícia do PCI Concursos (não oficial)",
+          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior"
+        },
+        {
+          "texto": "Notícia do Acheconcursos (não oficial)",
+          "url": "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-prefeitura-de-bom-jesus-sc-abre-vagas-7-655-95539"
+        }
+      ]
     }
   ],
-  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 24/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
+  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 28/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
 }
