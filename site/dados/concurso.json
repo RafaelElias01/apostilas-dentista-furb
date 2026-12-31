@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "28/12/2026",
+  "atualizadoEm": "31/12/2026",
   "avisoTopo": "Somente certames com inscrições abertas. Certames encerrados foram removidos. Prazos podem mudar; confirme o edital e o portal oficial antes de se inscrever.",
   "situacao": [
     {
@@ -78,57 +78,162 @@
       ]
     },
     {
-      "titulo": "Ituporanga (SC): processo seletivo (PENDENTE de conferência no edital)",
-      "texto": "Processo Seletivo Edital nº 002/2026 (Empregos Públicos) da Prefeitura, organizado pelo Instituto Tupy. Cirurgião-dentista: cadastro de reserva, 40 horas por semana, salário de R$ 8.585,88; inscrições até 30/12/2026 às 20h. PENDENTE: dados vindos só de sites de notícias; o edital oficial não pôde ser aberto.",
-      "encerraEm": "2026-12-30T20:00:00-03:00",
+      "titulo": "Lajeado Grande (SC): concurso público (PENDENTE de conferência no edital)",
+      "texto": "Concurso Público nº 001/2026 da Prefeitura, banca Fundação FAFIPA. Odontólogo: 1 vaga, 30 horas por semana, R$ 8.770,89, com exigência de especialização em Endodontia segundo notícias; inscrições de 16/12/2026 (8h) a 17/01/2027 (23h59). PENDENTE: dados vindos de agregadores; o edital oficial não pôde ser aberto.",
+      "encerraEm": "2027-01-17T23:59:00-03:00",
       "cargos": [
         {
-          "cargo": "Cirurgião-dentista",
-          "vagas": "Cadastro de reserva (PENDENTE: confirmar no edital)",
-          "salario": "R$ 8.585,88 (PENDENTE: só em notícias)",
+          "cargo": "Odontólogo",
+          "vagas": "1 vaga (PENDENTE: fontes divergem sobre o total do edital)",
+          "salario": "R$ 8.770,89 (PENDENTE: só em notícias)",
+          "cargaHoraria": "30 horas por semana (PENDENTE)",
+          "requisitos": "PENDENTE: notícia cita especialização em Endodontia; conferir no edital"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "Fundação FAFIPA (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Inscrições",
+          "valor": "De 8h de 16/12/2026 às 23h59 de 17/01/2027 (PENDENTE)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "14/02/2027 (PENDENTE: segundo notícias)"
+        }
+      ],
+      "fonteDados": "Só agregadores, consultados em 31/12/2026 (Agrobase, Aprova Concursos, AcheConcursos). O edital oficial NÃO foi aberto (rede restrita da rotina). Confirme tudo no edital antes de se inscrever.",
+      "links": [
+        {
+          "texto": "Edital no Agrobase (cópia; não oficial)",
+          "url": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Lajeado-Grande-SC-Edital.pdf"
+        },
+        {
+          "texto": "Notícia do Agrobase (não oficial)",
+          "url": "https://www.agrobase.com.br/concursos/2026/prefeitura-lajeado-grande-sc-concurso-001-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "Bom Jesus (SC): concurso público (PENDENTE de conferência no edital)",
+      "texto": "Concurso Público, Edital nº 01/2026 da Prefeitura, banca Aprender.com. Odontólogo: 1 vaga, 40 horas por semana, R$ 7.655,41; inscrições de 21/12/2026 (10h) a 19/01/2027 (14h). PENDENTE: dados vindos só de sites de notícias; o edital oficial não pôde ser aberto.",
+      "encerraEm": "2027-01-19T14:00:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Odontólogo",
+          "vagas": "1 vaga (PENDENTE: confirmar no edital)",
+          "salario": "R$ 7.655,41 (PENDENTE: só em notícias)",
           "cargaHoraria": "40 horas por semana (PENDENTE)",
+          "requisitos": "Graduação em Odontologia (PENDENTE: conferir registro no CRO e demais requisitos no edital)"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "Aprender.com (PENDENTE: segundo notícias)"
+        },
+        {
+          "rotulo": "Taxa de inscrição",
+          "valor": "R$ 200,00 segundo uma notícia (PENDENTE; outra fala em R$ 80,00 a R$ 200,00 conforme o cargo)"
+        },
+        {
+          "rotulo": "Inscrições",
+          "valor": "De 10h de 21/12/2026 às 14h de 19/01/2027, pelo site da banca (PENDENTE)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "31/01/2027, às 8h30, em Bom Jesus (PENDENTE: segundo notícias)"
+        }
+      ],
+      "fonteDados": "Só notícias, consultadas em 28/12/2026 (PCI Concursos, Acheconcursos e Folha Qconcursos). O edital oficial (prefeitura e site da banca Aprender.com) NÃO foi aberto. Confirme tudo no edital antes de se inscrever. Atenção: Bom Jesus do Oeste (SC) e Bom Jesus (RS) são outros certames.",
+      "links": [
+        {
+          "texto": "Notícia do PCI Concursos (não oficial)",
+          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior"
+        },
+        {
+          "texto": "Notícia do Acheconcursos (não oficial)",
+          "url": "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-prefeitura-de-bom-jesus-sc-abre-vagas-7-655-95539"
+        }
+      ]
+    },
+    {
+      "titulo": "Hulha Negra (RS): concurso público (PENDENTE de conferência no edital)",
+      "texto": "Concurso Público, Edital nº 01/2026 da Prefeitura, banca Fundatec. Dentista: vencimento básico de R$ 10.987,07 segundo guia de cargos; inscrições de 22/12/2026 a 01/02/2027 às 17h; prova prevista para 28/02/2027. PENDENTE: número de vagas e requisitos do cargo não encontrados; dados só de notícias.",
+      "encerraEm": "2027-02-01T17:00:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Dentista",
+          "vagas": "PENDENTE: não encontrado",
+          "salario": "R$ 10.987,07 (vencimento básico; PENDENTE: só em notícias)",
+          "cargaHoraria": "PENDENTE",
           "requisitos": "PENDENTE: não conferido no edital"
         }
       ],
       "detalhes": [
         {
           "rotulo": "Banca",
-          "valor": "Instituto Tupy (PENDENTE: segundo notícias)"
-        },
-        {
-          "rotulo": "Regime",
-          "valor": "Contratação temporária, cadastro de reserva (PENDENTE: segundo notícias)"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 100,00 para nível superior (PENDENTE)"
+          "valor": "Fundatec (PENDENTE: segundo notícias)"
         },
         {
           "rotulo": "Inscrições",
-          "valor": "De 10h de 17/12/2026 às 20h de 30/12/2026, pelo site do Instituto Tupy (PENDENTE)"
-        },
-        {
-          "rotulo": "Pagamento da taxa",
-          "valor": "Até 04/01/2027 (PENDENTE)"
+          "valor": "De 22/12/2026 a 01/02/2027, às 17h, no site da Fundatec (PENDENTE)"
         },
         {
           "rotulo": "Data da prova",
-          "valor": "30/01/2027 (PENDENTE: segundo notícias)"
+          "valor": "28/02/2027 (PENDENTE: segundo notícias)"
         }
       ],
-      "fonteDados": "Só notícias, consultadas em 24/12/2026 (PCI Concursos, Concursos no Brasil e Concursos SC). O edital oficial no portal do Instituto Tupy e no site da prefeitura NÃO foi aberto (o endereço não é acessível a partir do ambiente desta rotina). Confirme tudo no edital antes de se inscrever. Atenção: o Concurso Público 002/2026 de Ituporanga (inscrições de julho/agosto) é outro certame.",
+      "fonteDados": "Só notícias e guias, consultados em 31/12/2026 (Gran Cursos, AcheConcursos, Folha Qconcursos). O edital oficial NÃO foi aberto. Confirme tudo no edital antes de se inscrever.",
       "links": [
         {
-          "texto": "Notícia do Concursos no Brasil (não oficial)",
-          "url": "https://concursosnobrasil.com/concursos/sc/2026/12/17/processo-seletivo-ituporanga-em-sc-prefeitura-publica-3-editais"
+          "texto": "Notícia do AcheConcursos (não oficial)",
+          "url": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/concurso-prefeitura-hulha-negra-rs-2026-2027-inscricao-e-aberta-95595"
         },
         {
-          "texto": "Notícia do PCI Concursos (não oficial)",
-          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos"
+          "texto": "Guia do Gran Cursos (não oficial)",
+          "url": "https://blog.grancursosonline.com.br/concurso-hulha-negra-rs/"
+        }
+      ]
+    },
+    {
+      "titulo": "Jesuítas (PR): concurso público (PENDENTE; cargo de dentista não confirmado)",
+      "texto": "Concurso Público, Edital nº 001/2026 da Prefeitura, banca UNIOESTE/COGEPS. Um agregador lista Dentista II (2 vagas, R$ 5.022,86); inscrições de 21/12/2026 a 03/02/2027; prova prevista para 28/02/2027. PENDENTE: o cargo de dentista e os demais dados não foram confirmados no edital.",
+      "encerraEm": "2027-02-03T23:59:00-03:00",
+      "cargos": [
+        {
+          "cargo": "Dentista II",
+          "vagas": "2 vagas (PENDENTE: só em agregador)",
+          "salario": "R$ 5.022,86 (PENDENTE)",
+          "cargaHoraria": "PENDENTE",
+          "requisitos": "PENDENTE: não conferido no edital"
+        }
+      ],
+      "detalhes": [
+        {
+          "rotulo": "Banca",
+          "valor": "UNIOESTE/COGEPS (PENDENTE: segundo notícias)"
         },
         {
-          "texto": "Portal do Instituto Tupy (edital 86, oficial; não aberto nesta consulta)",
-          "url": "https://portal.institutotupy.com.br/edital/ver/86"
+          "rotulo": "Inscrições",
+          "valor": "De 21/12/2026 a 03/02/2027 (PENDENTE: horário do último dia e fontes divergentes)"
+        },
+        {
+          "rotulo": "Data da prova",
+          "valor": "28/02/2027 (PENDENTE)"
+        }
+      ],
+      "fonteDados": "Só agregadores, consultados em 31/12/2026 (Aprova Concursos, AcheConcursos, Gran Cursos). O edital oficial NÃO foi aberto. Confirme tudo no edital antes de se inscrever.",
+      "links": [
+        {
+          "texto": "Cargo no Aprova Concursos (não oficial)",
+          "url": "https://www.aprovaconcursos.com.br/concursos/prefeitura-municipal-de-jesuitas/dentista-ii-2"
+        },
+        {
+          "texto": "Edital no AcheConcursos (cópia; não oficial)",
+          "url": "https://www.acheconcursos.com.br/imagens/anexo/65703/edital.pdf"
         }
       ]
     },
@@ -182,50 +287,7 @@
           "url": "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/"
         }
       ]
-    },
-    {
-      "titulo": "Bom Jesus (SC): concurso público (PENDENTE de conferência no edital)",
-      "texto": "Concurso Público, Edital nº 01/2026 da Prefeitura, banca Aprender.com. Odontólogo: 1 vaga, 40 horas por semana, R$ 7.655,41; inscrições de 21/12/2026 (10h) a 19/01/2027 (14h). PENDENTE: dados vindos só de sites de notícias; o edital oficial não pôde ser aberto.",
-      "encerraEm": "2027-01-19T14:00:00-03:00",
-      "cargos": [
-        {
-          "cargo": "Odontólogo",
-          "vagas": "1 vaga (PENDENTE: confirmar no edital)",
-          "salario": "R$ 7.655,41 (PENDENTE: só em notícias)",
-          "cargaHoraria": "40 horas por semana (PENDENTE)",
-          "requisitos": "Graduação em Odontologia (PENDENTE: conferir registro no CRO e demais requisitos no edital)"
-        }
-      ],
-      "detalhes": [
-        {
-          "rotulo": "Banca",
-          "valor": "Aprender.com (PENDENTE: segundo notícias)"
-        },
-        {
-          "rotulo": "Taxa de inscrição",
-          "valor": "R$ 200,00 segundo uma notícia (PENDENTE; outra fala em R$ 80,00 a R$ 200,00 conforme o cargo)"
-        },
-        {
-          "rotulo": "Inscrições",
-          "valor": "De 10h de 21/12/2026 às 14h de 19/01/2027, pelo site da banca (PENDENTE)"
-        },
-        {
-          "rotulo": "Data da prova",
-          "valor": "31/01/2027, às 8h30, em Bom Jesus (PENDENTE: segundo notícias)"
-        }
-      ],
-      "fonteDados": "Só notícias, consultadas em 28/12/2026 (PCI Concursos, Acheconcursos e Folha Qconcursos). O edital oficial (prefeitura e site da banca Aprender.com) NÃO foi aberto. Confirme tudo no edital antes de se inscrever. Atenção: Bom Jesus do Oeste (SC) e Bom Jesus (RS) são outros certames.",
-      "links": [
-        {
-          "texto": "Notícia do PCI Concursos (não oficial)",
-          "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior"
-        },
-        {
-          "texto": "Notícia do Acheconcursos (não oficial)",
-          "url": "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-prefeitura-de-bom-jesus-sc-abre-vagas-7-655-95539"
-        }
-      ]
     }
   ],
-  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 28/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
+  "fonte": "Dados conferidos nos editais oficiais quando indicado; o que veio só de site de notícias está marcado como PENDENTE. Consulta em 31/12/2026. Uma rotina diária vigia mudanças de datas e novos documentos nas páginas listadas, enquanto as inscrições estão abertas."
 }

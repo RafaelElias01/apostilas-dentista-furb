@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T10:10:15.474Z",
+  "geradoEm": "2026-12-31T10:10:29.405Z",
   "itens": {
     "Chapecó (SC): inscrições de 07/12 a 07/01": {
       "https://concursos.objetivas.com.br/informacoes/2650/": {
@@ -15,7 +15,7 @@
         "sha": "7dda4be17551cb31e7c5586c496296aeabab3acf573f0cd28d458279303ea681",
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.439Z"
+        "verificadoEm": "2026-12-31T10:10:29.363Z"
       },
       "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf": {
         "datas": [
@@ -50,59 +50,25 @@
         "sha": "2aa695e1dc9d06c6d98a1c9337352ce160b5e088e1fa8c1cafc5a89b02a8bbff",
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.463Z"
+        "verificadoEm": "2026-12-31T10:10:29.389Z"
       }
     },
-    "Ituporanga (SC): processo seletivo (PENDENTE de conferência no edital)": {
-      "https://concursosnobrasil.com/concursos/sc/2026/12/17/processo-seletivo-ituporanga-em-sc-prefeitura-publica-3-editais": {
+    "Lajeado Grande (SC): concurso público (PENDENTE de conferência no edital)": {
+      "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Lajeado-Grande-SC-Edital.pdf": {
         "datas": null,
         "links": null,
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.464Z"
+        "verificadoEm": "2026-12-31T10:10:29.390Z"
       },
-      "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos": {
+      "https://www.agrobase.com.br/concursos/2026/prefeitura-lajeado-grande-sc-concurso-001-2026/": {
         "datas": null,
         "links": null,
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.465Z"
-      },
-      "https://portal.institutotupy.com.br/edital/ver/86": {
-        "datas": null,
-        "links": null,
-        "sha": null,
-        "status": "inacessivel",
-        "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.467Z"
-      }
-    },
-    "São José dos Pinhais (PR): concurso público (PENDENTE de conferência no edital)": {
-      "https://www.sjp.pr.gov.br/wp-content/uploads/2026/12/edital-de-concurso-publico-no-545-de-2026.pdf": {
-        "datas": null,
-        "links": null,
-        "sha": null,
-        "status": "inacessivel",
-        "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.468Z"
-      },
-      "https://www.agrobase.com.br/concursos/2026/prefeitura-sao-jose-dos-pinhais-pr-concurso-545-2026/": {
-        "datas": null,
-        "links": null,
-        "sha": null,
-        "status": "inacessivel",
-        "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.469Z"
-      },
-      "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/": {
-        "datas": null,
-        "links": null,
-        "sha": null,
-        "status": "inacessivel",
-        "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.470Z"
+        "verificadoEm": "2026-12-31T10:10:29.391Z"
       }
     },
     "Bom Jesus (SC): concurso público (PENDENTE de conferência no edital)": {
@@ -112,7 +78,7 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.471Z"
+        "verificadoEm": "2026-12-31T10:10:29.393Z"
       },
       "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-prefeitura-de-bom-jesus-sc-abre-vagas-7-655-95539": {
         "datas": null,
@@ -120,7 +86,69 @@
         "sha": null,
         "status": "inacessivel",
         "motivo": "erro de rede: ENOTFOUND",
-        "verificadoEm": "2026-12-28T10:10:15.472Z"
+        "verificadoEm": "2026-12-31T10:10:29.395Z"
+      }
+    },
+    "Hulha Negra (RS): concurso público (PENDENTE de conferência no edital)": {
+      "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/concurso-prefeitura-hulha-negra-rs-2026-2027-inscricao-e-aberta-95595": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.396Z"
+      },
+      "https://blog.grancursosonline.com.br/concurso-hulha-negra-rs/": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.397Z"
+      }
+    },
+    "Jesuítas (PR): concurso público (PENDENTE; cargo de dentista não confirmado)": {
+      "https://www.aprovaconcursos.com.br/concursos/prefeitura-municipal-de-jesuitas/dentista-ii-2": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.398Z"
+      },
+      "https://www.acheconcursos.com.br/imagens/anexo/65703/edital.pdf": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.399Z"
+      }
+    },
+    "São José dos Pinhais (PR): concurso público (PENDENTE de conferência no edital)": {
+      "https://www.sjp.pr.gov.br/wp-content/uploads/2026/12/edital-de-concurso-publico-no-545-de-2026.pdf": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.401Z"
+      },
+      "https://www.agrobase.com.br/concursos/2026/prefeitura-sao-jose-dos-pinhais-pr-concurso-545-2026/": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.401Z"
+      },
+      "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-sao-jose-dos-pinhais-pr/": {
+        "datas": null,
+        "links": null,
+        "sha": null,
+        "status": "inacessivel",
+        "motivo": "erro de rede: ENOTFOUND",
+        "verificadoEm": "2026-12-31T10:10:29.402Z"
       }
     }
   }
